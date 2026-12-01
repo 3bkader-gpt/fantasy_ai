@@ -1,4 +1,5 @@
 name: Autonomous FPL Agent & Pages Deploy
+run-name: "FPL Agent [${{ inputs.stage || 'tactical' }} - ${{ inputs.execution_mode || 'live' }}]"
 
 on:
   # Triggered dynamically by Cloudflare Edge Sentinel (exact T-2.5h Stage 1 & T-20m Stage 2)

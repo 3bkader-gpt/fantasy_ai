@@ -406,15 +406,18 @@ export default {
       const recentRuns = await checkRecentRuns(env);
       const now = Date.now();
 
-      // Stage 1 window is T-150m to T-30m. Suppress duplicate tactical runs within 180 minutes.
-      const hasRecentRun = recentRuns.some(r => {
+      // Stage 1 window is T-150m to T-30m. Only suppress if a TACTICAL run already fired within 180 minutes
+      // (a manual or early safety pulse must NEVER block Stage 1 tactical execution!).
+      const hasRecentTacticalRun = recentRuns.some(r => {
         const runTime = new Date(r.created_at).getTime();
-        return (now - runTime) < 180 * 60 * 1000;
+        const title = (r.display_title || r.name || "").toLowerCase();
+        const isSafetyOnly = title.includes("[safety") || title.includes("stage: safety");
+        return !isSafetyOnly && (now - runTime) < 180 * 60 * 1000;
       });
 
       // Stage 1: Tactical Window (T-2.5h: between 150m and 30m before deadline)
       if (gw.diffMinutes <= 150 && gw.diffMinutes > 30) {
-        if (!hasRecentRun) {
+        if (!hasRecentTacticalRun) {
           console.log(`[SENTINEL] Triggering Stage 1 Tactical Solver for GW${gw.nextGw}`);
           await sendTelegram(
             env,
@@ -445,7 +448,8 @@ export default {
       else if (gw.diffMinutes <= 22 && gw.diffMinutes > 2) {
         const hasRecentSafetyRun = recentRuns.some(r => {
           const runTime = new Date(r.created_at).getTime();
-          return (now - runTime) < 20 * 60 * 1000;
+          const title = (r.display_title || r.name || "").toLowerCase();
+          return title.includes("[safety") && (now - runTime) < 25 * 60 * 1000;
         });
 
         if (!hasRecentSafetyRun) {
