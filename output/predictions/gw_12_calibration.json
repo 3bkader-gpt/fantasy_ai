@@ -1,0 +1,12 @@
+{
+  "gameweek": 12,
+  "sample_size_60m": 201,
+  "mae": 2.531,
+  "rmse": 3.352,
+  "spearman_rho": 0.1556,
+  "predicted_xi_xp": 63.34,
+  "actual_xi_with_cap": 51,
+  "captain_name": "N.Jackson",
+  "captain_actual_pts": 2,
+  "gk_actual_pts": 1
+}
