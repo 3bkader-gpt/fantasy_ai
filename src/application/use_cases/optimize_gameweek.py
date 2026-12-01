@@ -219,8 +219,8 @@ class OptimizeGameweekUseCase:
                     decay=horizon_decay,
                     nlp_insights=nlp_insights,
                 )
-                wc_res = InitialSquadBuilder().build_squad(
-                    players=wc_candidates,
+                wc_res = InitialSquadBuilder().solve(
+                    all_players=wc_candidates,
                     budget=wc_budget,
                     min_starter_chance=75,
                 )
