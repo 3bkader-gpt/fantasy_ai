@@ -1,0 +1,12 @@
+{
+  "gameweek": 13,
+  "sample_size_60m": 206,
+  "mae": 2.08,
+  "rmse": 2.653,
+  "spearman_rho": 0.0286,
+  "predicted_xi_xp": 62.71,
+  "actual_xi_with_cap": 48,
+  "captain_name": "Wirtz",
+  "captain_actual_pts": 10,
+  "gk_actual_pts": 3
+}
