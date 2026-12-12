@@ -1,0 +1,12 @@
+{
+  "gameweek": 14,
+  "sample_size_60m": 204,
+  "mae": 2.564,
+  "rmse": 3.228,
+  "spearman_rho": -0.0149,
+  "predicted_xi_xp": 64.45,
+  "actual_xi_with_cap": 52,
+  "captain_name": "Tavernier",
+  "captain_actual_pts": 2,
+  "gk_actual_pts": 9
+}
