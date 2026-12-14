@@ -192,13 +192,14 @@ class OptimizeGameweekUseCase:
             next_gw=next_gw
         )
 
-        # 5a. Pure AI Autonomous Wildcard Execution when recommended (HIGH) & no bboost/3xc active
+        # 5a. Pure AI Autonomous Wildcard / Free Hit Execution when recommended (HIGH) & no bboost/3xc active
         transfer_chip: Optional[str] = None
         chip_rec = plan.chip_recommendation or {}
+        rec_chip_name = chip_rec.get("recommended_chip")
         if (
-            chip_rec.get("recommended_chip") == "wildcard"
+            rec_chip_name in ("wildcard", "freehit")
             and not chip_rec.get("auto_activate_chip")
-            and chips_available.get("wildcard", 0) > 0
+            and chips_available.get(rec_chip_name, 0) > 0
             and transfers_made == 0
         ):
             try:
@@ -210,12 +211,14 @@ class OptimizeGameweekUseCase:
                     sum((p.selling_price or p.now_cost) for p in current_squad) / 10.0 + bank,
                     1,
                 )
-                wc_fixtures = self.repository.get_team_fixtures(next_gw, weeks_ahead=5)
+                # Free Hit optimizes purely for 1 GW; Wildcard optimizes for 5-GW horizon
+                chip_horizon = 1 if rec_chip_name == "freehit" else 5
+                wc_fixtures = self.repository.get_team_fixtures(next_gw, weeks_ahead=chip_horizon)
                 wc_candidates = self.xp_engine.enrich_players_with_horizon_xp(
                     players=[p.clone() for p in all_players],
                     team_fixtures=wc_fixtures,
                     next_gw=next_gw,
-                    weeks_ahead=5,
+                    weeks_ahead=chip_horizon,
                     decay=horizon_decay,
                     nlp_insights=nlp_insights,
                 )
@@ -247,13 +250,13 @@ class OptimizeGameweekUseCase:
                         plan.new_players = wc_squad
                         plan.final_lineup = wc_lineup
                         plan.new_bank = round(wc_budget - sum(p.cost for p in wc_squad), 1)
-                        transfer_chip = "wildcard"
+                        transfer_chip = rec_chip_name
                         logger.info(
-                            f"Pure AI Wildcard activated for GW{next_gw}: {len(wc_transfers)} transfers, "
+                            f"Pure AI {rec_chip_name.upper()} activated for GW{next_gw}: {len(wc_transfers)} transfers, "
                             f"budget £{wc_budget:.1f}m, new bank £{plan.new_bank:.1f}m."
                         )
             except Exception as e:
-                logger.warning(f"Autonomous Wildcard builder skipped: {e}")
+                logger.warning(f"Autonomous {rec_chip_name} builder skipped: {e}")
 
         # 5b. Log pre-deadline Out-of-Sample prediction snapshot for post-GW calibration
         try:

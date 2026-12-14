@@ -47,36 +47,42 @@ class ChipEvaluator:
                     "auto_safe": True
                 })
 
-        # 2. Triple Captain
+        # 2. Triple Captain (calibrated to realistic Probabilistic Poisson xP scale: 5.2 - 7.0+)
         if chips_available.get("3xc", 0) > 0:
-            tc_threshold = 7.5 if urgent else 9.0
+            must_use_now = gws_remaining <= len(avail_names)
+            tc_threshold = 0.0 if must_use_now else (5.2 if urgent else 7.0)
             if captain_xp >= tc_threshold:
                 recs.append({
                     "chip": ChipType.TRIPLE_CAPTAIN.value,
                     "reason": (
                         f"الكابتن {lineup.captain.name} يملك نقاط متوقعة عالية ({captain_xp:.1f} xP)"
-                        + (f" ومع اقتراب انتهاء خواص النصف عند GW{half_end_gw} (متبقي {gws_remaining} جولات) يُنصح بتفعيل Triple Captain." if urgent else " في مواجهة سهلة أو جولة مزدوجة (DGW).")
+                        + (f" ومع اقتراب انتهاء خواص النصف عند GW{half_end_gw} (متبقي {gws_remaining} جولات) يجب تفعيل Triple Captain الآن." if (urgent or must_use_now) else " في مواجهة سهلة أو جولة مزدوجة (DGW).")
                     ),
-                    "confidence": "HIGH" if (captain_xp >= 9.5 or urgent) else "MEDIUM",
-                    "urgent": urgent,
+                    "confidence": "HIGH" if (captain_xp >= 6.5 or urgent or must_use_now) else "MEDIUM",
+                    "urgent": urgent or must_use_now,
                     "auto_safe": True
                 })
 
         # 3. Free Hit / Wildcard
         unfit_count = sum(1 for p in squad_15 if not p.is_available)
         blank_count = sum(1 for p in squad_15 if p.next_fixture == "BLANK")
+        must_use_now = gws_remaining <= len(avail_names)
 
-        if chips_available.get("freehit", 0) > 0 and (blank_count >= 4 or (unfit_count + blank_count) >= 5):
+        if chips_available.get("freehit", 0) > 0 and (blank_count >= 4 or (unfit_count + blank_count) >= 5 or must_use_now):
             recs.append({
                 "chip": ChipType.FREE_HIT.value,
-                "reason": f"لديك {blank_count} لاعبين في جولة فراغ (Blank) أو مصابين. تفعيل Free Hit ينقذ جولتك دون المساس بهيكل الفريق المستقبلي.",
-                "confidence": "VERY HIGH",
-                "urgent": urgent,
+                "reason": (
+                    f"تبقى {gws_remaining} جولات فقط على انتهاء Free Hit النصف الأول (GW{half_end_gw}) — تفعيلها الآن لبناء أفضل تشكيلة جولة واحدة مجاناً."
+                    if must_use_now and blank_count < 4
+                    else f"لديك {blank_count} لاعبين في جولة فراغ (Blank) أو مصابين. تفعيل Free Hit ينقذ جولتك دون المساس بهيكل الفريق المستقبلي."
+                ),
+                "confidence": "VERY HIGH" if blank_count >= 4 else "HIGH",
+                "urgent": urgent or must_use_now,
                 "auto_safe": False
             })
 
         idle_bank_trigger = bank >= 10.0 and not any(r.get("chip") == ChipType.BENCH_BOOST.value for r in recs)
-        if chips_available.get("wildcard", 0) > 0 and (unfit_count >= 4 or idle_bank_trigger or (urgent and gws_remaining <= 2)):
+        if chips_available.get("wildcard", 0) > 0 and (unfit_count >= 4 or idle_bank_trigger or must_use_now or (urgent and gws_remaining <= 2)):
             if idle_bank_trigger and unfit_count < 4:
                 wc_reason = (
                     f"لديك £{bank:.1f}m مركونة في البنك لا تشارك في الملعب! تفعيل Wildcard الآن (قبل انتهائها في GW{half_end_gw}) "
