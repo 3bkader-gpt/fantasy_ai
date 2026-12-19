@@ -2,88 +2,36 @@
   "meta": {
     "manager_name": "FPL Manager",
     "team_name": "FPL Squad",
-    "gameweek": 15,
-    "deadline": "2026-12-12T13:30:00Z",
-    "rank": 10511507,
-    "total_points": 493,
-    "team_value": 103.6,
-    "bank": 0.4,
+    "gameweek": 16,
+    "deadline": "2026-12-19T11:00:00Z",
+    "rank": 10362430,
+    "total_points": 561,
+    "team_value": 103.8,
+    "bank": 0.3,
     "free_transfers": 1,
     "dry_run": false,
-    "last_updated": "2026-12-12T11:02:36.121365Z"
+    "last_updated": "2026-12-19T08:34:04.567834Z"
   },
-  "formation": "3-5-2",
-  "total_xp": 64.4,
+  "formation": "3-4-3",
+  "total_xp": 66.4,
   "captain": {
-    "id": 426,
-    "name": "B.Fernandes",
-    "team": "MUN",
-    "position": "MID",
-    "cost": 11.6,
-    "xp": 6.1,
-    "horizon_xp": 15.3,
-    "fixture": "CRY (A) [FDR 2]",
-    "expected_minutes": 90.0,
-    "is_captain": true,
-    "is_vice_captain": false,
-    "fixtures_5gw": [
-      {
-        "gw": 15,
-        "opponent": "CRY",
-        "is_home": false,
-        "fdr": 2
-      },
-      {
-        "gw": 16,
-        "opponent": "ARS",
-        "is_home": false,
-        "fdr": 5
-      },
-      {
-        "gw": 17,
-        "opponent": "NFO",
-        "is_home": true,
-        "fdr": 3
-      },
-      {
-        "gw": 18,
-        "opponent": "-",
-        "is_home": true,
-        "fdr": 3
-      },
-      {
-        "gw": 19,
-        "opponent": "-",
-        "is_home": true,
-        "fdr": 3
-      }
-    ],
-    "press_insight": null
-  },
-  "vice_captain": {
     "id": 411,
     "name": "Haaland",
     "team": "MCI",
     "position": "FWD",
     "cost": 15.8,
-    "xp": 6.4,
+    "xp": 7.0,
     "horizon_xp": 16.9,
-    "fixture": "CHE (H) [FDR 4]",
+    "fixture": "HUL (H) [FDR 3]",
     "expected_minutes": 90.0,
-    "is_captain": false,
-    "is_vice_captain": true,
+    "is_captain": true,
+    "is_vice_captain": false,
     "fixtures_5gw": [
-      {
-        "gw": 15,
-        "opponent": "CHE",
-        "is_home": true,
-        "fdr": 4
-      },
       {
         "gw": 16,
         "opponent": "HUL",
         "is_home": true,
-        "fdr": 2
+        "fdr": 3
       },
       {
         "gw": 17,
@@ -93,12 +41,64 @@
       },
       {
         "gw": 18,
+        "opponent": "EVE",
+        "is_home": false,
+        "fdr": 3
+      },
+      {
+        "gw": 19,
         "opponent": "-",
         "is_home": true,
         "fdr": 3
       },
       {
+        "gw": 20,
+        "opponent": "-",
+        "is_home": true,
+        "fdr": 3
+      }
+    ],
+    "press_insight": null
+  },
+  "vice_captain": {
+    "id": 68,
+    "name": "Tavernier",
+    "team": "BOU",
+    "position": "MID",
+    "cost": 6.9,
+    "xp": 6.2,
+    "horizon_xp": 15.1,
+    "fixture": "COV (H) [FDR 2]",
+    "expected_minutes": 90.0,
+    "is_captain": false,
+    "is_vice_captain": true,
+    "fixtures_5gw": [
+      {
+        "gw": 16,
+        "opponent": "COV",
+        "is_home": true,
+        "fdr": 2
+      },
+      {
+        "gw": 17,
+        "opponent": "TOT",
+        "is_home": false,
+        "fdr": 3
+      },
+      {
+        "gw": 18,
+        "opponent": "CRY",
+        "is_home": false,
+        "fdr": 2
+      },
+      {
         "gw": 19,
+        "opponent": "-",
+        "is_home": true,
+        "fdr": 3
+      },
+      {
+        "gw": 20,
         "opponent": "-",
         "is_home": true,
         "fdr": 3
@@ -108,44 +108,44 @@
   },
   "starters": [
     {
-      "id": 572,
-      "name": "Tzolakis",
-      "team": "HUL",
+      "id": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
       "position": "GK",
-      "cost": 4.7,
-      "xp": 4.3,
-      "horizon_xp": 10.9,
-      "fixture": "TOT (H) [FDR 3]",
+      "cost": 4.9,
+      "xp": 4.5,
+      "horizon_xp": 10.5,
+      "fixture": "IPS (H) [FDR 2]",
       "expected_minutes": 90.0,
       "is_captain": false,
       "is_vice_captain": false,
       "fixtures_5gw": [
         {
-          "gw": 15,
-          "opponent": "TOT",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
           "gw": 16,
-          "opponent": "MCI",
-          "is_home": false,
-          "fdr": 5
+          "opponent": "IPS",
+          "is_home": true,
+          "fdr": 2
         },
         {
           "gw": 17,
-          "opponent": "LIV",
-          "is_home": true,
-          "fdr": 4
+          "opponent": "FUL",
+          "is_home": false,
+          "fdr": 2
         },
         {
           "gw": 18,
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -159,19 +159,13 @@
       "team": "BHA",
       "position": "DEF",
       "cost": 5.7,
-      "xp": 5.6,
-      "horizon_xp": 14.7,
-      "fixture": "EVE (H) [FDR 3]",
+      "xp": 6.5,
+      "horizon_xp": 13.8,
+      "fixture": "IPS (H) [FDR 2]",
       "expected_minutes": 90.0,
       "is_captain": false,
       "is_vice_captain": false,
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "EVE",
-          "is_home": true,
-          "fdr": 3
-        },
         {
           "gw": 16,
           "opponent": "IPS",
@@ -182,16 +176,22 @@
           "gw": 17,
           "opponent": "FUL",
           "is_home": false,
-          "fdr": 3
+          "fdr": 2
         },
         {
           "gw": 18,
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -204,20 +204,14 @@
       "name": "Hill",
       "team": "BOU",
       "position": "DEF",
-      "cost": 5.8,
-      "xp": 4.6,
-      "horizon_xp": 13.0,
-      "fixture": "ARS (A) [FDR 5]",
+      "cost": 5.9,
+      "xp": 6.0,
+      "horizon_xp": 14.1,
+      "fixture": "COV (H) [FDR 2]",
       "expected_minutes": 90.0,
       "is_captain": false,
       "is_vice_captain": false,
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "ARS",
-          "is_home": false,
-          "fdr": 5
-        },
         {
           "gw": 16,
           "opponent": "COV",
@@ -232,104 +226,18 @@
         },
         {
           "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ],
-      "press_insight": null
-    },
-    {
-      "id": 112,
-      "name": "Van Hecke",
-      "team": "TOT",
-      "position": "DEF",
-      "cost": 5.3,
-      "xp": 4.5,
-      "horizon_xp": 11.1,
-      "fixture": "HUL (A) [FDR 2]",
-      "expected_minutes": 90.0,
-      "is_captain": false,
-      "is_vice_captain": false,
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "HUL",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 16,
-          "opponent": "LIV",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 17,
-          "opponent": "BOU",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ],
-      "press_insight": null
-    },
-    {
-      "id": 426,
-      "name": "B.Fernandes",
-      "team": "MUN",
-      "position": "MID",
-      "cost": 11.6,
-      "xp": 6.1,
-      "horizon_xp": 15.3,
-      "fixture": "CRY (A) [FDR 2]",
-      "expected_minutes": 90.0,
-      "is_captain": true,
-      "is_vice_captain": false,
-      "fixtures_5gw": [
-        {
-          "gw": 15,
           "opponent": "CRY",
           "is_home": false,
           "fdr": 2
         },
         {
-          "gw": 16,
-          "opponent": "ARS",
-          "is_home": false,
-          "fdr": 5
-        },
-        {
-          "gw": 17,
-          "opponent": "NFO",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -338,44 +246,136 @@
       "press_insight": null
     },
     {
-      "id": 183,
-      "name": "Rudoni",
-      "team": "COV",
-      "position": "MID",
-      "cost": 5.1,
-      "xp": 6.0,
-      "horizon_xp": 15.2,
-      "fixture": "AVL (H) [FDR 3]",
+      "id": 31,
+      "name": "Konsa",
+      "team": "ARS",
+      "position": "DEF",
+      "cost": 4.6,
+      "xp": 4.3,
+      "horizon_xp": 10.0,
+      "fixture": "MUN (H) [FDR 2]",
       "expected_minutes": 90.0,
       "is_captain": false,
       "is_vice_captain": false,
       "fixtures_5gw": [
         {
-          "gw": 15,
-          "opponent": "AVL",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
           "gw": 16,
-          "opponent": "BOU",
-          "is_home": false,
-          "fdr": 4
+          "opponent": "MUN",
+          "is_home": true,
+          "fdr": 2
         },
         {
           "gw": 17,
-          "opponent": "CHE",
-          "is_home": true,
-          "fdr": 4
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
         },
         {
           "gw": 18,
+          "opponent": "FUL",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ],
+      "press_insight": null
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "team": "BOU",
+      "position": "MID",
+      "cost": 6.9,
+      "xp": 6.2,
+      "horizon_xp": 15.1,
+      "fixture": "COV (H) [FDR 2]",
+      "expected_minutes": 90.0,
+      "is_captain": false,
+      "is_vice_captain": true,
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "COV",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
           "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ],
+      "press_insight": null
+    },
+    {
+      "id": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "cost": 8.1,
+      "xp": 5.5,
+      "horizon_xp": 13.9,
+      "fixture": "TOT (H) [FDR 3]",
+      "expected_minutes": 90.0,
+      "is_captain": false,
+      "is_vice_captain": false,
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "TOT",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "HUL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "AVL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -388,20 +388,14 @@
       "name": "Barnes",
       "team": "NEW",
       "position": "MID",
-      "cost": 6.4,
-      "xp": 5.8,
-      "horizon_xp": 14.3,
-      "fixture": "IPS (A) [FDR 2]",
+      "cost": 6.5,
+      "xp": 5.0,
+      "horizon_xp": 13.3,
+      "fixture": "BRE (A) [FDR 4]",
       "expected_minutes": 90.0,
       "is_captain": false,
       "is_vice_captain": false,
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "IPS",
-          "is_home": false,
-          "fdr": 2
-        },
         {
           "gw": 16,
           "opponent": "BRE",
@@ -416,58 +410,18 @@
         },
         {
           "gw": 18,
-          "opponent": "-",
+          "opponent": "NFO",
           "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ],
-      "press_insight": null
-    },
-    {
-      "id": 366,
-      "name": "Wirtz",
-      "team": "LIV",
-      "position": "MID",
-      "cost": 8.0,
-      "xp": 5.3,
-      "horizon_xp": 13.3,
-      "fixture": "LEE (H) [FDR 3]",
-      "expected_minutes": 90.0,
-      "is_captain": false,
-      "is_vice_captain": false,
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "LEE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "TOT",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opponent": "HUL",
-          "is_home": false,
           "fdr": 2
         },
         {
-          "gw": 18,
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -476,44 +430,44 @@
       "press_insight": null
     },
     {
-      "id": 68,
-      "name": "Tavernier",
-      "team": "BOU",
+      "id": 183,
+      "name": "Rudoni",
+      "team": "COV",
       "position": "MID",
-      "cost": 7.0,
+      "cost": 5.1,
       "xp": 4.8,
-      "horizon_xp": 13.9,
-      "fixture": "ARS (A) [FDR 5]",
+      "horizon_xp": 14.2,
+      "fixture": "BOU (A) [FDR 3]",
       "expected_minutes": 90.0,
       "is_captain": false,
       "is_vice_captain": false,
       "fixtures_5gw": [
         {
-          "gw": 15,
-          "opponent": "ARS",
-          "is_home": false,
-          "fdr": 5
-        },
-        {
           "gw": 16,
-          "opponent": "COV",
-          "is_home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 17,
-          "opponent": "TOT",
+          "opponent": "BOU",
           "is_home": false,
           "fdr": 3
         },
         {
+          "gw": 17,
+          "opponent": "CHE",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
           "gw": 18,
-          "opponent": "-",
+          "opponent": "BRE",
           "is_home": true,
           "fdr": 3
         },
         {
           "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -527,24 +481,18 @@
       "team": "MCI",
       "position": "FWD",
       "cost": 15.8,
-      "xp": 6.4,
+      "xp": 7.0,
       "horizon_xp": 16.9,
-      "fixture": "CHE (H) [FDR 4]",
+      "fixture": "HUL (H) [FDR 3]",
       "expected_minutes": 90.0,
-      "is_captain": false,
-      "is_vice_captain": true,
+      "is_captain": true,
+      "is_vice_captain": false,
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "CHE",
-          "is_home": true,
-          "fdr": 4
-        },
         {
           "gw": 16,
           "opponent": "HUL",
           "is_home": true,
-          "fdr": 2
+          "fdr": 3
         },
         {
           "gw": 17,
@@ -554,106 +502,18 @@
         },
         {
           "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ],
-      "press_insight": null
-    },
-    {
-      "id": 166,
-      "name": "N.Jackson",
-      "team": "AVL",
-      "position": "FWD",
-      "cost": 7.1,
-      "xp": 4.6,
-      "horizon_xp": 10.4,
-      "fixture": "COV (A) [FDR 2]",
-      "expected_minutes": 90.0,
-      "is_captain": false,
-      "is_vice_captain": false,
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "COV",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 16,
-          "opponent": "CHE",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 17,
-          "opponent": "LEE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ],
-      "press_insight": null
-    }
-  ],
-  "bench": [
-    {
-      "id": 109,
-      "name": "Verbruggen",
-      "team": "BHA",
-      "position": "GK",
-      "cost": 4.9,
-      "xp": 4.2,
-      "horizon_xp": 10.9,
-      "fixture": "EVE (H) [FDR 3]",
-      "expected_minutes": 90.0,
-      "is_captain": false,
-      "is_vice_captain": false,
-      "fixtures_5gw": [
-        {
-          "gw": 15,
           "opponent": "EVE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "IPS",
-          "is_home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 17,
-          "opponent": "FUL",
           "is_home": false,
           "fdr": 3
         },
         {
-          "gw": 18,
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -667,19 +527,13 @@
       "team": "BOU",
       "position": "FWD",
       "cost": 6.8,
-      "xp": 4.0,
-      "horizon_xp": 11.4,
-      "fixture": "ARS (A) [FDR 5]",
+      "xp": 5.2,
+      "horizon_xp": 12.7,
+      "fixture": "COV (H) [FDR 2]",
       "expected_minutes": 90.0,
       "is_captain": false,
       "is_vice_captain": false,
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "ARS",
-          "is_home": false,
-          "fdr": 5
-        },
         {
           "gw": 16,
           "opponent": "COV",
@@ -694,12 +548,204 @@
         },
         {
           "gw": 18,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ],
+      "press_insight": null
+    },
+    {
+      "id": 166,
+      "name": "N.Jackson",
+      "team": "AVL",
+      "position": "FWD",
+      "cost": 7.1,
+      "xp": 5.0,
+      "horizon_xp": 12.6,
+      "fixture": "CHE (A) [FDR 4]",
+      "expected_minutes": 90.0,
+      "is_captain": false,
+      "is_vice_captain": false,
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "CHE",
+          "is_home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 17,
+          "opponent": "LEE",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "LIV",
+          "is_home": true,
+          "fdr": 4
+        },
+        {
           "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ],
+      "press_insight": null
+    }
+  ],
+  "bench": [
+    {
+      "id": 572,
+      "name": "Tzolakis",
+      "team": "HUL",
+      "position": "GK",
+      "cost": 4.7,
+      "xp": 4.3,
+      "horizon_xp": 11.3,
+      "fixture": "MCI (A) [FDR 5]",
+      "expected_minutes": 90.0,
+      "is_captain": false,
+      "is_vice_captain": false,
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "MCI",
+          "is_home": false,
+          "fdr": 5
+        },
+        {
+          "gw": 17,
+          "opponent": "LIV",
+          "is_home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 18,
+          "opponent": "LEE",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ],
+      "press_insight": null
+    },
+    {
+      "id": 426,
+      "name": "B.Fernandes",
+      "team": "MUN",
+      "position": "MID",
+      "cost": 11.7,
+      "xp": 4.5,
+      "horizon_xp": 14.8,
+      "fixture": "ARS (A) [FDR 5]",
+      "expected_minutes": 90.0,
+      "is_captain": false,
+      "is_vice_captain": false,
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "ARS",
+          "is_home": false,
+          "fdr": 5
+        },
+        {
+          "gw": 17,
+          "opponent": "NFO",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "SUN",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ],
+      "press_insight": null
+    },
+    {
+      "id": 112,
+      "name": "Van Hecke",
+      "team": "TOT",
+      "position": "DEF",
+      "cost": 5.2,
+      "xp": 4.0,
+      "horizon_xp": 10.8,
+      "fixture": "LIV (A) [FDR 4]",
+      "expected_minutes": 90.0,
+      "is_captain": false,
+      "is_vice_captain": false,
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "LIV",
+          "is_home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 17,
+          "opponent": "BOU",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "BHA",
+          "is_home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -713,19 +759,13 @@
       "team": "LEE",
       "position": "DEF",
       "cost": 4.6,
-      "xp": 3.7,
-      "horizon_xp": 10.0,
-      "fixture": "LIV (A) [FDR 4]",
-      "expected_minutes": 90.0,
+      "xp": 2.6,
+      "horizon_xp": 6.1,
+      "fixture": "FUL (H) [FDR 2]",
+      "expected_minutes": 52.8,
       "is_captain": false,
       "is_vice_captain": false,
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "LIV",
-          "is_home": false,
-          "fdr": 4
-        },
         {
           "gw": 16,
           "opponent": "FUL",
@@ -740,8 +780,8 @@
         },
         {
           "gw": 18,
-          "opponent": "-",
-          "is_home": true,
+          "opponent": "HUL",
+          "is_home": false,
           "fdr": 3
         },
         {
@@ -749,45 +789,54 @@
           "opponent": "-",
           "is_home": true,
           "fdr": 3
-        }
-      ],
-      "press_insight": null
-    },
-    {
-      "id": 31,
-      "name": "Konsa",
-      "team": "ARS",
-      "position": "DEF",
-      "cost": 4.7,
-      "xp": 3.7,
-      "horizon_xp": 9.8,
-      "fixture": "BOU (H) [FDR 3]",
-      "expected_minutes": 90.0,
-      "is_captain": false,
-      "is_vice_captain": false,
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "BOU",
-          "is_home": true,
-          "fdr": 3
         },
         {
-          "gw": 16,
-          "opponent": "MUN",
+          "gw": 20,
+          "opponent": "-",
           "is_home": true,
           "fdr": 3
+        }
+      ],
+      "press_insight": {
+        "player_id": 332,
+        "player_name": "Justin",
+        "fitness_sentiment": "minor_doubt",
+        "minute_multiplier": 0.75,
+        "summary_ar": "جاستن يعاني من كدمة وهناك شكوك خفيفة حول جاهزيته التامة بنسبة 75%.",
+        "summary_en": "Justin is nursing a knock and has a 75% chance of featuring.",
+        "risk_level": "MEDIUM",
+        "headline_reference": "Knock - 75% chance of playing"
+      }
+    }
+  ],
+  "transfers": [],
+  "market_candidates": [
+    {
+      "id": 109,
+      "name": "Verbruggen",
+      "team": "BHA",
+      "position": "GK",
+      "cost": 4.9,
+      "xp": 4.5,
+      "horizon_xp": 10.5,
+      "fixture": "IPS (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "IPS",
+          "is_home": true,
+          "fdr": 2
         },
         {
           "gw": 17,
-          "opponent": "CRY",
+          "opponent": "FUL",
           "is_home": false,
           "fdr": 2
         },
         {
           "gw": 18,
-          "opponent": "-",
-          "is_home": true,
+          "opponent": "TOT",
+          "is_home": false,
           "fdr": 3
         },
         {
@@ -795,27 +844,15 @@
           "opponent": "-",
           "is_home": true,
           "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
         }
-      ],
-      "press_insight": null
-    }
-  ],
-  "transfers": [
-    {
-      "player_out": {
-        "name": "Alysson",
-        "team": "AVL",
-        "xp": 4.2
-      },
-      "player_in": {
-        "name": "Barnes",
-        "team": "NEW",
-        "cost": 6.4,
-        "xp": 5.8
-      }
-    }
-  ],
-  "market_candidates": [
+      ]
+    },
     {
       "id": 572,
       "name": "Tzolakis",
@@ -823,15 +860,9 @@
       "position": "GK",
       "cost": 4.7,
       "xp": 4.3,
-      "horizon_xp": 10.9,
-      "fixture": "TOT (H) [FDR 3]",
+      "horizon_xp": 11.3,
+      "fixture": "MCI (A) [FDR 5]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "TOT",
-          "is_home": true,
-          "fdr": 3
-        },
         {
           "gw": 16,
           "opponent": "MCI",
@@ -846,7 +877,7 @@
         },
         {
           "gw": 18,
-          "opponent": "-",
+          "opponent": "LEE",
           "is_home": true,
           "fdr": 3
         },
@@ -855,45 +886,9 @@
           "opponent": "-",
           "is_home": true,
           "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 109,
-      "name": "Verbruggen",
-      "team": "BHA",
-      "position": "GK",
-      "cost": 4.9,
-      "xp": 4.2,
-      "horizon_xp": 10.9,
-      "fixture": "EVE (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "EVE",
-          "is_home": true,
-          "fdr": 3
         },
         {
-          "gw": 16,
-          "opponent": "IPS",
-          "is_home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 17,
-          "opponent": "FUL",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -906,16 +901,10 @@
       "team": "BRE",
       "position": "GK",
       "cost": 5.0,
-      "xp": 3.9,
-      "horizon_xp": 10.1,
-      "fixture": "FUL (A) [FDR 3]",
+      "xp": 4.2,
+      "horizon_xp": 10.7,
+      "fixture": "NEW (H) [FDR 3]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "FUL",
-          "is_home": false,
-          "fdr": 3
-        },
         {
           "gw": 16,
           "opponent": "NEW",
@@ -930,12 +919,18 @@
         },
         {
           "gw": 18,
+          "opponent": "COV",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -943,41 +938,83 @@
       ]
     },
     {
-      "id": 496,
-      "name": "Kinsky",
-      "team": "TOT",
+      "id": 385,
+      "name": "Trafford",
+      "team": "LEE",
       "position": "GK",
-      "cost": 4.5,
-      "xp": 3.8,
-      "horizon_xp": 9.0,
-      "fixture": "HUL (A) [FDR 2]",
+      "cost": 5.2,
+      "xp": 4.1,
+      "horizon_xp": 10.1,
+      "fixture": "FUL (H) [FDR 2]",
       "fixtures_5gw": [
         {
-          "gw": 15,
-          "opponent": "HUL",
-          "is_home": false,
+          "gw": 16,
+          "opponent": "FUL",
+          "is_home": true,
           "fdr": 2
         },
         {
-          "gw": 16,
-          "opponent": "LIV",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
           "gw": 17,
-          "opponent": "BOU",
-          "is_home": true,
+          "opponent": "AVL",
+          "is_home": false,
           "fdr": 3
         },
         {
           "gw": 18,
+          "opponent": "HUL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Petrović",
+      "team": "BOU",
+      "position": "GK",
+      "cost": 4.5,
+      "xp": 3.9,
+      "horizon_xp": 8.3,
+      "fixture": "COV (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "COV",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
           "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -990,16 +1027,10 @@
       "team": "CRY",
       "position": "GK",
       "cost": 4.9,
-      "xp": 3.6,
-      "horizon_xp": 9.4,
-      "fixture": "MUN (H) [FDR 3]",
+      "xp": 3.8,
+      "horizon_xp": 9.6,
+      "fixture": "SUN (A) [FDR 3]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "MUN",
-          "is_home": true,
-          "fdr": 3
-        },
         {
           "gw": 16,
           "opponent": "SUN",
@@ -1014,12 +1045,144 @@
         },
         {
           "gw": 18,
-          "opponent": "-",
+          "opponent": "BOU",
           "is_home": true,
           "fdr": 3
         },
         {
           "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Raya",
+      "team": "ARS",
+      "position": "GK",
+      "cost": 6.2,
+      "xp": 3.7,
+      "horizon_xp": 9.0,
+      "fixture": "MUN (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "MUN",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "FUL",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 384,
+      "name": "Donnarumma",
+      "team": "MCI",
+      "position": "GK",
+      "cost": 5.4,
+      "xp": 3.7,
+      "horizon_xp": 8.5,
+      "fixture": "HUL (H) [FDR 3]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "HUL",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "NEW",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "EVE",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 350,
+      "name": "A.Becker",
+      "team": "LIV",
+      "position": "GK",
+      "cost": 5.5,
+      "xp": 3.6,
+      "horizon_xp": 9.0,
+      "fixture": "TOT (H) [FDR 3]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "TOT",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "HUL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "AVL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -1033,15 +1196,9 @@
       "position": "GK",
       "cost": 4.8,
       "xp": 3.6,
-      "horizon_xp": 9.3,
-      "fixture": "NFO (H) [FDR 3]",
+      "horizon_xp": 8.6,
+      "fixture": "CRY (H) [FDR 2]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "NFO",
-          "is_home": true,
-          "fdr": 3
-        },
         {
           "gw": 16,
           "opponent": "CRY",
@@ -1056,12 +1213,18 @@
         },
         {
           "gw": 18,
+          "opponent": "MUN",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -1074,16 +1237,10 @@
       "team": "NEW",
       "position": "GK",
       "cost": 5.0,
-      "xp": 3.6,
-      "horizon_xp": 9.0,
-      "fixture": "IPS (A) [FDR 2]",
+      "xp": 3.5,
+      "horizon_xp": 9.1,
+      "fixture": "BRE (A) [FDR 4]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "IPS",
-          "is_home": false,
-          "fdr": 2
-        },
         {
           "gw": 16,
           "opponent": "BRE",
@@ -1098,264 +1255,18 @@
         },
         {
           "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 350,
-      "name": "A.Becker",
-      "team": "LIV",
-      "position": "GK",
-      "cost": 5.5,
-      "xp": 3.5,
-      "horizon_xp": 9.1,
-      "fixture": "LEE (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "LEE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "TOT",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opponent": "HUL",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 564,
-      "name": "Scherpen",
-      "team": "IPS",
-      "position": "GK",
-      "cost": 4.4,
-      "xp": 3.4,
-      "horizon_xp": 8.5,
-      "fixture": "NEW (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "NEW",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "BHA",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 17,
-          "opponent": "BRE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 384,
-      "name": "Donnarumma",
-      "team": "MCI",
-      "position": "GK",
-      "cost": 5.4,
-      "xp": 3.4,
-      "horizon_xp": 9.0,
-      "fixture": "CHE (H) [FDR 4]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "CHE",
-          "is_home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 16,
-          "opponent": "HUL",
+          "opponent": "NFO",
           "is_home": true,
           "fdr": 2
         },
         {
-          "gw": 17,
-          "opponent": "NEW",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
           "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 1,
-      "name": "Raya",
-      "team": "ARS",
-      "position": "GK",
-      "cost": 6.2,
-      "xp": 3.4,
-      "horizon_xp": 8.7,
-      "fixture": "BOU (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "BOU",
-          "is_home": true,
-          "fdr": 3
         },
         {
-          "gw": 16,
-          "opponent": "MUN",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opponent": "CRY",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 467,
-      "name": "Sels",
-      "team": "NFO",
-      "position": "GK",
-      "cost": 4.9,
-      "xp": 3.4,
-      "horizon_xp": 8.2,
-      "fixture": "SUN (A) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "SUN",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "EVE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opponent": "MUN",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 385,
-      "name": "Trafford",
-      "team": "LEE",
-      "position": "GK",
-      "cost": 5.2,
-      "xp": 3.3,
-      "horizon_xp": 9.1,
-      "fixture": "LIV (A) [FDR 4]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "LIV",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 16,
-          "opponent": "FUL",
-          "is_home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 17,
-          "opponent": "AVL",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -1369,15 +1280,9 @@
       "position": "GK",
       "cost": 4.9,
       "xp": 3.3,
-      "horizon_xp": 8.6,
-      "fixture": "MCI (A) [FDR 5]",
+      "horizon_xp": 8.8,
+      "fixture": "AVL (H) [FDR 3]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "MCI",
-          "is_home": false,
-          "fdr": 5
-        },
         {
           "gw": 16,
           "opponent": "AVL",
@@ -1392,12 +1297,18 @@
         },
         {
           "gw": 18,
+          "opponent": "IPS",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -1405,41 +1316,83 @@
       ]
     },
     {
-      "id": 597,
-      "name": "Suzuki",
-      "team": "AVL",
+      "id": 467,
+      "name": "Sels",
+      "team": "NFO",
       "position": "GK",
-      "cost": 5.1,
+      "cost": 4.9,
       "xp": 3.3,
-      "horizon_xp": 8.3,
-      "fixture": "COV (A) [FDR 2]",
+      "horizon_xp": 7.7,
+      "fixture": "EVE (H) [FDR 3]",
       "fixtures_5gw": [
         {
-          "gw": 15,
-          "opponent": "COV",
-          "is_home": false,
-          "fdr": 2
+          "gw": 16,
+          "opponent": "EVE",
+          "is_home": true,
+          "fdr": 3
         },
         {
+          "gw": 17,
+          "opponent": "MUN",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "NEW",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 496,
+      "name": "Kinsky",
+      "team": "TOT",
+      "position": "GK",
+      "cost": 4.5,
+      "xp": 3.1,
+      "horizon_xp": 8.6,
+      "fixture": "LIV (A) [FDR 4]",
+      "fixtures_5gw": [
+        {
           "gw": 16,
-          "opponent": "CHE",
+          "opponent": "LIV",
           "is_home": false,
           "fdr": 4
         },
         {
           "gw": 17,
-          "opponent": "LEE",
+          "opponent": "BOU",
           "is_home": true,
           "fdr": 3
         },
         {
           "gw": 18,
+          "opponent": "BHA",
+          "is_home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -1447,21 +1400,15 @@
       ]
     },
     {
-      "id": 300,
-      "name": "Walton",
+      "id": 564,
+      "name": "Scherpen",
       "team": "IPS",
       "position": "GK",
-      "cost": 4.4,
-      "xp": 3.2,
-      "horizon_xp": 7.9,
-      "fixture": "NEW (H) [FDR 3]",
+      "cost": 4.3,
+      "xp": 3.1,
+      "horizon_xp": 8.4,
+      "fixture": "BHA (A) [FDR 4]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "NEW",
-          "is_home": true,
-          "fdr": 3
-        },
         {
           "gw": 16,
           "opponent": "BHA",
@@ -1476,96 +1423,60 @@
         },
         {
           "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 412,
-      "name": "Lammens",
-      "team": "MUN",
-      "position": "GK",
-      "cost": 4.7,
-      "xp": 3.1,
-      "horizon_xp": 7.7,
-      "fixture": "CRY (A) [FDR 2]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "CRY",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 16,
-          "opponent": "ARS",
-          "is_home": false,
-          "fdr": 5
-        },
-        {
-          "gw": 17,
-          "opponent": "NFO",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 110,
-      "name": "Rushworth",
-      "team": "COV",
-      "position": "GK",
-      "cost": 4.5,
-      "xp": 3.0,
-      "horizon_xp": 7.8,
-      "fixture": "AVL (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "AVL",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "BOU",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 17,
           "opponent": "CHE",
           "is_home": true,
-          "fdr": 4
+          "fdr": 3
         },
         {
-          "gw": 18,
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 597,
+      "name": "Suzuki",
+      "team": "AVL",
+      "position": "GK",
+      "cost": 5.1,
+      "xp": 3.1,
+      "horizon_xp": 8.4,
+      "fixture": "CHE (A) [FDR 4]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "CHE",
+          "is_home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 17,
+          "opponent": "LEE",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "LIV",
+          "is_home": true,
+          "fdr": 4
+        },
+        {
           "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -1578,16 +1489,10 @@
       "team": "CRY",
       "position": "GK",
       "cost": 4.4,
-      "xp": 2.9,
-      "horizon_xp": 7.6,
-      "fixture": "MUN (H) [FDR 3]",
+      "xp": 3.1,
+      "horizon_xp": 7.3,
+      "fixture": "SUN (A) [FDR 3]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "MUN",
-          "is_home": true,
-          "fdr": 3
-        },
         {
           "gw": 16,
           "opponent": "SUN",
@@ -1602,12 +1507,60 @@
         },
         {
           "gw": 18,
-          "opponent": "-",
+          "opponent": "BOU",
           "is_home": true,
           "fdr": 3
         },
         {
           "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 226,
+      "name": "Pickford",
+      "team": "EVE",
+      "position": "GK",
+      "cost": 5.5,
+      "xp": 3.0,
+      "horizon_xp": 8.1,
+      "fixture": "NFO (A) [FDR 3]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "NFO",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "SUN",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "MCI",
+          "is_home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -1621,20 +1574,14 @@
       "position": "GK",
       "cost": 4.5,
       "xp": 2.9,
-      "horizon_xp": 7.5,
-      "fixture": "BRE (H) [FDR 3]",
+      "horizon_xp": 7.4,
+      "fixture": "LEE (A) [FDR 4]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "BRE",
-          "is_home": true,
-          "fdr": 3
-        },
         {
           "gw": 16,
           "opponent": "LEE",
           "is_home": false,
-          "fdr": 3
+          "fdr": 4
         },
         {
           "gw": 17,
@@ -1644,12 +1591,60 @@
         },
         {
           "gw": 18,
+          "opponent": "ARS",
+          "is_home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 412,
+      "name": "Lammens",
+      "team": "MUN",
+      "position": "GK",
+      "cost": 4.7,
+      "xp": 2.8,
+      "horizon_xp": 7.6,
+      "fixture": "ARS (A) [FDR 5]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "ARS",
+          "is_home": false,
+          "fdr": 5
+        },
+        {
+          "gw": 17,
+          "opponent": "NFO",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "SUN",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
           "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -1662,16 +1657,10 @@
       "team": "BHA",
       "position": "DEF",
       "cost": 5.7,
-      "xp": 5.6,
-      "horizon_xp": 14.7,
-      "fixture": "EVE (H) [FDR 3]",
+      "xp": 6.5,
+      "horizon_xp": 13.8,
+      "fixture": "IPS (H) [FDR 2]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "EVE",
-          "is_home": true,
-          "fdr": 3
-        },
         {
           "gw": 16,
           "opponent": "IPS",
@@ -1682,16 +1671,22 @@
           "gw": 17,
           "opponent": "FUL",
           "is_home": false,
-          "fdr": 3
+          "fdr": 2
         },
         {
           "gw": 18,
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -1699,41 +1694,125 @@
       ]
     },
     {
-      "id": 533,
-      "name": "Mukiele",
-      "team": "SUN",
+      "id": 60,
+      "name": "Hill",
+      "team": "BOU",
       "position": "DEF",
-      "cost": 5.3,
-      "xp": 4.9,
-      "horizon_xp": 12.6,
-      "fixture": "NFO (H) [FDR 3]",
+      "cost": 5.9,
+      "xp": 6.0,
+      "horizon_xp": 14.1,
+      "fixture": "COV (H) [FDR 2]",
       "fixtures_5gw": [
         {
-          "gw": 15,
-          "opponent": "NFO",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
           "gw": 16,
-          "opponent": "CRY",
+          "opponent": "COV",
           "is_home": true,
           "fdr": 2
         },
         {
           "gw": 17,
-          "opponent": "EVE",
+          "opponent": "TOT",
           "is_home": false,
           "fdr": 3
         },
         {
           "gw": 18,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 566,
+      "name": "Silva",
+      "team": "BOU",
+      "position": "DEF",
+      "cost": 5.2,
+      "xp": 5.5,
+      "horizon_xp": 13.1,
+      "fixture": "COV (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "COV",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
           "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 504,
+      "name": "Vuskovic",
+      "team": "BHA",
+      "position": "DEF",
+      "cost": 5.6,
+      "xp": 5.5,
+      "horizon_xp": 12.3,
+      "fixture": "IPS (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "IPS",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "FUL",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -1746,609 +1825,15 @@
       "team": "MCI",
       "position": "DEF",
       "cost": 6.2,
-      "xp": 4.8,
-      "horizon_xp": 13.4,
-      "fixture": "CHE (H) [FDR 4]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "CHE",
-          "is_home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 16,
-          "opponent": "HUL",
-          "is_home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 17,
-          "opponent": "NEW",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 502,
-      "name": "Robertson",
-      "team": "TOT",
-      "position": "DEF",
-      "cost": 4.3,
-      "xp": 4.8,
-      "horizon_xp": 10.8,
-      "fixture": "HUL (A) [FDR 2]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "HUL",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 16,
-          "opponent": "LIV",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 17,
-          "opponent": "BOU",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 656,
-      "name": "Mfuni",
-      "team": "COV",
-      "position": "DEF",
-      "cost": 4.0,
-      "xp": 4.7,
-      "horizon_xp": 11.6,
-      "fixture": "AVL (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "AVL",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "BOU",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 17,
-          "opponent": "CHE",
-          "is_home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 504,
-      "name": "Vuskovic",
-      "team": "BHA",
-      "position": "DEF",
-      "cost": 5.5,
-      "xp": 4.7,
-      "horizon_xp": 12.1,
-      "fixture": "EVE (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "EVE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "IPS",
-          "is_home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 17,
-          "opponent": "FUL",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 256,
-      "name": "Tete",
-      "team": "FUL",
-      "position": "DEF",
-      "cost": 4.4,
-      "xp": 4.6,
-      "horizon_xp": 11.7,
-      "fixture": "BRE (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "BRE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "LEE",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opponent": "BHA",
-          "is_home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 60,
-      "name": "Hill",
-      "team": "BOU",
-      "position": "DEF",
-      "cost": 5.8,
-      "xp": 4.6,
-      "horizon_xp": 13.0,
-      "fixture": "ARS (A) [FDR 5]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "ARS",
-          "is_home": false,
-          "fdr": 5
-        },
-        {
-          "gw": 16,
-          "opponent": "COV",
-          "is_home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 17,
-          "opponent": "TOT",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 4,
-      "name": "Gabriel",
-      "team": "ARS",
-      "position": "DEF",
-      "cost": 8.2,
-      "xp": 4.6,
+      "xp": 5.3,
       "horizon_xp": 12.4,
-      "fixture": "BOU (H) [FDR 3]",
+      "fixture": "HUL (H) [FDR 3]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "BOU",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "MUN",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opponent": "CRY",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 498,
-      "name": "Senesi",
-      "team": "TOT",
-      "position": "DEF",
-      "cost": 5.6,
-      "xp": 4.6,
-      "horizon_xp": 11.3,
-      "fixture": "HUL (A) [FDR 2]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "HUL",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 16,
-          "opponent": "LIV",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 17,
-          "opponent": "BOU",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 499,
-      "name": "Pedro Porro",
-      "team": "TOT",
-      "position": "DEF",
-      "cost": 5.3,
-      "xp": 4.6,
-      "horizon_xp": 10.7,
-      "fixture": "HUL (A) [FDR 2]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "HUL",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 16,
-          "opponent": "LIV",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 17,
-          "opponent": "BOU",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 173,
-      "name": "Thomas",
-      "team": "COV",
-      "position": "DEF",
-      "cost": 4.0,
-      "xp": 4.5,
-      "horizon_xp": 11.3,
-      "fixture": "AVL (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "AVL",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "BOU",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 17,
-          "opponent": "CHE",
-          "is_home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 112,
-      "name": "Van Hecke",
-      "team": "TOT",
-      "position": "DEF",
-      "cost": 5.3,
-      "xp": 4.5,
-      "horizon_xp": 11.1,
-      "fixture": "HUL (A) [FDR 2]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "HUL",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 16,
-          "opponent": "LIV",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 17,
-          "opponent": "BOU",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 446,
-      "name": "Schär",
-      "team": "NEW",
-      "position": "DEF",
-      "cost": 4.8,
-      "xp": 4.5,
-      "horizon_xp": 10.6,
-      "fixture": "IPS (A) [FDR 2]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "IPS",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 16,
-          "opponent": "BRE",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 17,
-          "opponent": "MCI",
-          "is_home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 449,
-      "name": "Hall",
-      "team": "NEW",
-      "position": "DEF",
-      "cost": 5.2,
-      "xp": 4.5,
-      "horizon_xp": 10.9,
-      "fixture": "IPS (A) [FDR 2]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "IPS",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 16,
-          "opponent": "BRE",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 17,
-          "opponent": "MCI",
-          "is_home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 10,
-      "name": "White",
-      "team": "ARS",
-      "position": "DEF",
-      "cost": 5.2,
-      "xp": 4.4,
-      "horizon_xp": 11.4,
-      "fixture": "BOU (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "BOU",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "MUN",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opponent": "CRY",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 391,
-      "name": "Gvardiol",
-      "team": "MCI",
-      "position": "DEF",
-      "cost": 5.5,
-      "xp": 4.4,
-      "horizon_xp": 11.7,
-      "fixture": "CHE (H) [FDR 4]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "CHE",
-          "is_home": true,
-          "fdr": 4
-        },
         {
           "gw": 16,
           "opponent": "HUL",
           "is_home": true,
-          "fdr": 2
+          "fdr": 3
         },
         {
           "gw": 17,
@@ -2358,8 +1843,8 @@
         },
         {
           "gw": 18,
-          "opponent": "-",
-          "is_home": true,
+          "opponent": "EVE",
+          "is_home": false,
           "fdr": 3
         },
         {
@@ -2367,87 +1852,9 @@
           "opponent": "-",
           "is_home": true,
           "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 596,
-      "name": "Ruggeri",
-      "team": "AVL",
-      "position": "DEF",
-      "cost": 4.3,
-      "xp": 4.4,
-      "horizon_xp": 10.9,
-      "fixture": "COV (A) [FDR 2]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "COV",
-          "is_home": false,
-          "fdr": 2
         },
         {
-          "gw": 16,
-          "opponent": "CHE",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 17,
-          "opponent": "LEE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 586,
-      "name": "Mendy",
-      "team": "HUL",
-      "position": "DEF",
-      "cost": 4.1,
-      "xp": 4.4,
-      "horizon_xp": 10.8,
-      "fixture": "TOT (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "TOT",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "MCI",
-          "is_home": false,
-          "fdr": 5
-        },
-        {
-          "gw": 17,
-          "opponent": "LIV",
-          "is_home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -2460,16 +1867,10 @@
       "team": "LEE",
       "position": "DEF",
       "cost": 4.9,
-      "xp": 4.4,
-      "horizon_xp": 12.0,
-      "fixture": "LIV (A) [FDR 4]",
+      "xp": 5.1,
+      "horizon_xp": 12.3,
+      "fixture": "FUL (H) [FDR 2]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "LIV",
-          "is_home": false,
-          "fdr": 4
-        },
         {
           "gw": 16,
           "opponent": "FUL",
@@ -2484,8 +1885,8 @@
         },
         {
           "gw": 18,
-          "opponent": "-",
-          "is_home": true,
+          "opponent": "HUL",
+          "is_home": false,
           "fdr": 3
         },
         {
@@ -2493,129 +1894,51 @@
           "opponent": "-",
           "is_home": true,
           "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
         }
       ]
     },
     {
-      "id": 426,
-      "name": "B.Fernandes",
-      "team": "MUN",
-      "position": "MID",
-      "cost": 11.6,
-      "xp": 6.1,
-      "horizon_xp": 15.3,
-      "fixture": "CRY (A) [FDR 2]",
+      "id": 4,
+      "name": "Gabriel",
+      "team": "ARS",
+      "position": "DEF",
+      "cost": 8.3,
+      "xp": 5.1,
+      "horizon_xp": 12.2,
+      "fixture": "MUN (H) [FDR 2]",
       "fixtures_5gw": [
         {
-          "gw": 15,
+          "gw": 16,
+          "opponent": "MUN",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
           "opponent": "CRY",
           "is_home": false,
           "fdr": 2
         },
         {
-          "gw": 16,
-          "opponent": "ARS",
-          "is_home": false,
-          "fdr": 5
-        },
-        {
-          "gw": 17,
-          "opponent": "NFO",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
           "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 183,
-      "name": "Rudoni",
-      "team": "COV",
-      "position": "MID",
-      "cost": 5.1,
-      "xp": 6.0,
-      "horizon_xp": 15.2,
-      "fixture": "AVL (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "AVL",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "BOU",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 17,
-          "opponent": "CHE",
-          "is_home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 453,
-      "name": "Barnes",
-      "team": "NEW",
-      "position": "MID",
-      "cost": 6.4,
-      "xp": 5.8,
-      "horizon_xp": 14.3,
-      "fixture": "IPS (A) [FDR 2]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "IPS",
+          "opponent": "FUL",
           "is_home": false,
           "fdr": 2
         },
         {
-          "gw": 16,
-          "opponent": "BRE",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 17,
-          "opponent": "MCI",
-          "is_home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 18,
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -2623,41 +1946,545 @@
       ]
     },
     {
-      "id": 480,
-      "name": "Gibbs-White",
-      "team": "NFO",
-      "position": "MID",
-      "cost": 8.0,
-      "xp": 5.6,
-      "horizon_xp": 16.1,
-      "fixture": "SUN (A) [FDR 3]",
+      "id": 533,
+      "name": "Mukiele",
+      "team": "SUN",
+      "position": "DEF",
+      "cost": 5.3,
+      "xp": 5.0,
+      "horizon_xp": 12.3,
+      "fixture": "CRY (H) [FDR 2]",
       "fixtures_5gw": [
         {
-          "gw": 15,
-          "opponent": "SUN",
+          "gw": 16,
+          "opponent": "CRY",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "EVE",
           "is_home": false,
           "fdr": 3
         },
         {
-          "gw": 16,
-          "opponent": "EVE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
+          "gw": 18,
           "opponent": "MUN",
           "is_home": false,
           "fdr": 3
         },
         {
-          "gw": 18,
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "White",
+      "team": "ARS",
+      "position": "DEF",
+      "cost": 5.2,
+      "xp": 5.0,
+      "horizon_xp": 11.4,
+      "fixture": "MUN (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "MUN",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "FUL",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
           "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 334,
+      "name": "Muharemović",
+      "team": "LEE",
+      "position": "DEF",
+      "cost": 5.4,
+      "xp": 5.0,
+      "horizon_xp": 12.2,
+      "fixture": "FUL (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "FUL",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "AVL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "HUL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 391,
+      "name": "Gvardiol",
+      "team": "MCI",
+      "position": "DEF",
+      "cost": 5.5,
+      "xp": 4.9,
+      "horizon_xp": 10.9,
+      "fixture": "HUL (H) [FDR 3]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "HUL",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "NEW",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "EVE",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "name": "Costinha",
+      "team": "BHA",
+      "position": "DEF",
+      "cost": 4.5,
+      "xp": 4.8,
+      "horizon_xp": 10.4,
+      "fixture": "IPS (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "IPS",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "FUL",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 598,
+      "name": "Elvedi",
+      "team": "LEE",
+      "position": "DEF",
+      "cost": 4.5,
+      "xp": 4.7,
+      "horizon_xp": 11.3,
+      "fixture": "FUL (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "FUL",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "AVL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "HUL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Calafiori",
+      "team": "ARS",
+      "position": "DEF",
+      "cost": 5.6,
+      "xp": 4.6,
+      "horizon_xp": 11.0,
+      "fixture": "MUN (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "MUN",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "FUL",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 388,
+      "name": "Guéhi",
+      "team": "MCI",
+      "position": "DEF",
+      "cost": 5.9,
+      "xp": 4.6,
+      "horizon_xp": 10.2,
+      "fixture": "HUL (H) [FDR 3]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "HUL",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "NEW",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "EVE",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 539,
+      "name": "O'Nien",
+      "team": "SUN",
+      "position": "DEF",
+      "cost": 3.9,
+      "xp": 4.5,
+      "horizon_xp": 11.8,
+      "fixture": "CRY (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "CRY",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "EVE",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "MUN",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 641,
+      "name": "Bard",
+      "team": "LEE",
+      "position": "DEF",
+      "cost": 4.5,
+      "xp": 4.5,
+      "horizon_xp": 10.8,
+      "fixture": "FUL (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "FUL",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "AVL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "HUL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 330,
+      "name": "Bogle",
+      "team": "LEE",
+      "position": "DEF",
+      "cost": 4.9,
+      "xp": 4.5,
+      "horizon_xp": 10.5,
+      "fixture": "FUL (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "FUL",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "AVL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "HUL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 389,
+      "name": "Matheus N.",
+      "team": "MCI",
+      "position": "DEF",
+      "cost": 5.9,
+      "xp": 4.5,
+      "horizon_xp": 9.9,
+      "fixture": "HUL (H) [FDR 3]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "HUL",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "NEW",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "EVE",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 534,
+      "name": "Hume",
+      "team": "SUN",
+      "position": "DEF",
+      "cost": 4.1,
+      "xp": 4.5,
+      "horizon_xp": 10.7,
+      "fixture": "CRY (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "CRY",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "EVE",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "MUN",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -2669,17 +2496,11 @@
       "name": "Groß",
       "team": "BHA",
       "position": "MID",
-      "cost": 6.3,
-      "xp": 5.5,
-      "horizon_xp": 14.1,
-      "fixture": "EVE (H) [FDR 3]",
+      "cost": 6.4,
+      "xp": 6.4,
+      "horizon_xp": 14.4,
+      "fixture": "IPS (H) [FDR 2]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "EVE",
-          "is_home": true,
-          "fdr": 3
-        },
         {
           "gw": 16,
           "opponent": "IPS",
@@ -2690,180 +2511,12 @@
           "gw": 17,
           "opponent": "FUL",
           "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 399,
-      "name": "Cherki",
-      "team": "MCI",
-      "position": "MID",
-      "cost": 7.5,
-      "xp": 5.5,
-      "horizon_xp": 14.0,
-      "fixture": "CHE (H) [FDR 4]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "CHE",
-          "is_home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 16,
-          "opponent": "HUL",
-          "is_home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 17,
-          "opponent": "NEW",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 398,
-      "name": "Foden",
-      "team": "MCI",
-      "position": "MID",
-      "cost": 6.8,
-      "xp": 5.4,
-      "horizon_xp": 14.8,
-      "fixture": "CHE (H) [FDR 4]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "CHE",
-          "is_home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 16,
-          "opponent": "HUL",
-          "is_home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 17,
-          "opponent": "NEW",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 95,
-      "name": "O.Dango",
-      "team": "BRE",
-      "position": "MID",
-      "cost": 6.2,
-      "xp": 5.4,
-      "horizon_xp": 13.9,
-      "fixture": "FUL (A) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "FUL",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "NEW",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opponent": "IPS",
-          "is_home": false,
           "fdr": 2
         },
         {
           "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 366,
-      "name": "Wirtz",
-      "team": "LIV",
-      "position": "MID",
-      "cost": 8.0,
-      "xp": 5.3,
-      "horizon_xp": 13.3,
-      "fixture": "LEE (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "LEE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
           "opponent": "TOT",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opponent": "HUL",
           "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
           "fdr": 3
         },
         {
@@ -2871,129 +2524,51 @@
           "opponent": "-",
           "is_home": true,
           "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
         }
       ]
     },
     {
-      "id": 427,
-      "name": "Mbeumo",
-      "team": "MUN",
+      "id": 68,
+      "name": "Tavernier",
+      "team": "BOU",
       "position": "MID",
-      "cost": 7.6,
-      "xp": 5.2,
-      "horizon_xp": 12.6,
-      "fixture": "CRY (A) [FDR 2]",
+      "cost": 6.9,
+      "xp": 6.2,
+      "horizon_xp": 15.1,
+      "fixture": "COV (H) [FDR 2]",
       "fixtures_5gw": [
         {
-          "gw": 15,
+          "gw": 16,
+          "opponent": "COV",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
           "opponent": "CRY",
           "is_home": false,
           "fdr": 2
         },
         {
-          "gw": 16,
-          "opponent": "ARS",
-          "is_home": false,
-          "fdr": 5
-        },
-        {
-          "gw": 17,
-          "opponent": "NFO",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
           "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 428,
-      "name": "Cunha",
-      "team": "MUN",
-      "position": "MID",
-      "cost": 7.8,
-      "xp": 5.2,
-      "horizon_xp": 12.1,
-      "fixture": "CRY (A) [FDR 2]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "CRY",
-          "is_home": false,
-          "fdr": 2
         },
         {
-          "gw": 16,
-          "opponent": "ARS",
-          "is_home": false,
-          "fdr": 5
-        },
-        {
-          "gw": 17,
-          "opponent": "NFO",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 211,
-      "name": "Yeremy",
-      "team": "CRY",
-      "position": "MID",
-      "cost": 5.5,
-      "xp": 5.2,
-      "horizon_xp": 12.3,
-      "fixture": "MUN (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "MUN",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "SUN",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opponent": "ARS",
-          "is_home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -3006,16 +2581,10 @@
       "team": "BHA",
       "position": "MID",
       "cost": 5.8,
-      "xp": 5.1,
-      "horizon_xp": 14.4,
-      "fixture": "EVE (H) [FDR 3]",
+      "xp": 6.1,
+      "horizon_xp": 14.1,
+      "fixture": "IPS (H) [FDR 2]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "EVE",
-          "is_home": true,
-          "fdr": 3
-        },
         {
           "gw": 16,
           "opponent": "IPS",
@@ -3026,16 +2595,22 @@
           "gw": 17,
           "opponent": "FUL",
           "is_home": false,
-          "fdr": 3
+          "fdr": 2
         },
         {
           "gw": 18,
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -3048,16 +2623,10 @@
       "team": "CHE",
       "position": "MID",
       "cost": 6.3,
-      "xp": 5.1,
-      "horizon_xp": 13.2,
-      "fixture": "MCI (A) [FDR 5]",
+      "xp": 6.0,
+      "horizon_xp": 14.2,
+      "fixture": "AVL (H) [FDR 3]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "MCI",
-          "is_home": false,
-          "fdr": 5
-        },
         {
           "gw": 16,
           "opponent": "AVL",
@@ -3072,12 +2641,564 @@
         },
         {
           "gw": 18,
+          "opponent": "IPS",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 398,
+      "name": "Foden",
+      "team": "MCI",
+      "position": "MID",
+      "cost": 6.8,
+      "xp": 5.9,
+      "horizon_xp": 14.1,
+      "fixture": "HUL (H) [FDR 3]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "HUL",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "NEW",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "EVE",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
           "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Ødegaard",
+      "team": "ARS",
+      "position": "MID",
+      "cost": 6.7,
+      "xp": 5.8,
+      "horizon_xp": 14.2,
+      "fixture": "MUN (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "MUN",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "FUL",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 399,
+      "name": "Cherki",
+      "team": "MCI",
+      "position": "MID",
+      "cost": 7.5,
+      "xp": 5.8,
+      "horizon_xp": 13.2,
+      "fixture": "HUL (H) [FDR 3]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "HUL",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "NEW",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "EVE",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 480,
+      "name": "Gibbs-White",
+      "team": "NFO",
+      "position": "MID",
+      "cost": 8.0,
+      "xp": 5.7,
+      "horizon_xp": 15.2,
+      "fixture": "EVE (H) [FDR 3]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "EVE",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "MUN",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "NEW",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Kluivert",
+      "team": "BOU",
+      "position": "MID",
+      "cost": 5.9,
+      "xp": 5.6,
+      "horizon_xp": 13.3,
+      "fixture": "COV (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "COV",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 366,
+      "name": "Wirtz",
+      "team": "LIV",
+      "position": "MID",
+      "cost": 8.1,
+      "xp": 5.5,
+      "horizon_xp": 13.9,
+      "fixture": "TOT (H) [FDR 3]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "TOT",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "HUL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "AVL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "name": "Adli",
+      "team": "BOU",
+      "position": "MID",
+      "cost": 4.8,
+      "xp": 5.4,
+      "horizon_xp": 12.9,
+      "fixture": "COV (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "COV",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Eze",
+      "team": "ARS",
+      "position": "MID",
+      "cost": 6.2,
+      "xp": 5.4,
+      "horizon_xp": 12.9,
+      "fixture": "MUN (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "MUN",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "FUL",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "name": "Gomez",
+      "team": "BHA",
+      "position": "MID",
+      "cost": 5.0,
+      "xp": 5.3,
+      "horizon_xp": 11.9,
+      "fixture": "IPS (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "IPS",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "FUL",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Manzambi",
+      "team": "AVL",
+      "position": "MID",
+      "cost": 6.2,
+      "xp": 5.3,
+      "horizon_xp": 13.0,
+      "fixture": "CHE (A) [FDR 4]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "CHE",
+          "is_home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 17,
+          "opponent": "LEE",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "LIV",
+          "is_home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "name": "O.Dango",
+      "team": "BRE",
+      "position": "MID",
+      "cost": 6.3,
+      "xp": 5.3,
+      "horizon_xp": 13.8,
+      "fixture": "NEW (H) [FDR 3]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "NEW",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "IPS",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "COV",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "name": "Kroupi.Jr",
+      "team": "BOU",
+      "position": "MID",
+      "cost": 7.3,
+      "xp": 5.2,
+      "horizon_xp": 12.6,
+      "fixture": "COV (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "COV",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 400,
+      "name": "Doku",
+      "team": "MCI",
+      "position": "MID",
+      "cost": 7.4,
+      "xp": 5.1,
+      "horizon_xp": 11.6,
+      "fixture": "HUL (H) [FDR 3]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "HUL",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "NEW",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "EVE",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -3091,15 +3212,9 @@
       "position": "MID",
       "cost": 6.9,
       "xp": 5.1,
-      "horizon_xp": 13.7,
-      "fixture": "LEE (H) [FDR 3]",
+      "horizon_xp": 14.0,
+      "fixture": "TOT (H) [FDR 3]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "LEE",
-          "is_home": true,
-          "fdr": 3
-        },
         {
           "gw": 16,
           "opponent": "TOT",
@@ -3110,12 +3225,12 @@
           "gw": 17,
           "opponent": "HUL",
           "is_home": false,
-          "fdr": 2
+          "fdr": 3
         },
         {
           "gw": 18,
-          "opponent": "-",
-          "is_home": true,
+          "opponent": "AVL",
+          "is_home": false,
           "fdr": 3
         },
         {
@@ -3123,45 +3238,51 @@
           "opponent": "-",
           "is_home": true,
           "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
         }
       ]
     },
     {
-      "id": 367,
-      "name": "Gakpo",
-      "team": "LIV",
+      "id": 40,
+      "name": "Rogers",
+      "team": "CHE",
       "position": "MID",
-      "cost": 7.0,
+      "cost": 8.0,
       "xp": 5.1,
-      "horizon_xp": 12.2,
-      "fixture": "LEE (H) [FDR 3]",
+      "horizon_xp": 12.4,
+      "fixture": "AVL (H) [FDR 3]",
       "fixtures_5gw": [
         {
-          "gw": 15,
-          "opponent": "LEE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
           "gw": 16,
-          "opponent": "TOT",
+          "opponent": "AVL",
           "is_home": true,
           "fdr": 3
         },
         {
           "gw": 17,
-          "opponent": "HUL",
+          "opponent": "COV",
           "is_home": false,
           "fdr": 2
         },
         {
           "gw": 18,
+          "opponent": "IPS",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -3169,167 +3290,41 @@
       ]
     },
     {
-      "id": 430,
-      "name": "Mount",
-      "team": "MUN",
+      "id": 237,
+      "name": "Ndiaye",
+      "team": "MCI",
       "position": "MID",
-      "cost": 5.4,
+      "cost": 5.6,
       "xp": 5.1,
-      "horizon_xp": 12.7,
-      "fixture": "CRY (A) [FDR 2]",
+      "horizon_xp": 11.9,
+      "fixture": "HUL (H) [FDR 3]",
       "fixtures_5gw": [
         {
-          "gw": 15,
-          "opponent": "CRY",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
           "gw": 16,
-          "opponent": "ARS",
-          "is_home": false,
-          "fdr": 5
-        },
-        {
-          "gw": 17,
-          "opponent": "NFO",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 14,
-      "name": "Eze",
-      "team": "ARS",
-      "position": "MID",
-      "cost": 6.2,
-      "xp": 5.0,
-      "horizon_xp": 13.4,
-      "fixture": "BOU (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "BOU",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "MUN",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opponent": "CRY",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 415,
-      "name": "Dorgu",
-      "team": "MUN",
-      "position": "MID",
-      "cost": 5.7,
-      "xp": 5.0,
-      "horizon_xp": 12.3,
-      "fixture": "CRY (A) [FDR 2]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "CRY",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 16,
-          "opponent": "ARS",
-          "is_home": false,
-          "fdr": 5
-        },
-        {
-          "gw": 17,
-          "opponent": "NFO",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 369,
-      "name": "Ngumoha",
-      "team": "LIV",
-      "position": "MID",
-      "cost": 5.7,
-      "xp": 5.0,
-      "horizon_xp": 12.3,
-      "fixture": "LEE (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "LEE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "TOT",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
           "opponent": "HUL",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "NEW",
           "is_home": false,
-          "fdr": 2
+          "fdr": 3
         },
         {
           "gw": 18,
+          "opponent": "EVE",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -3342,21 +3337,15 @@
       "team": "MCI",
       "position": "FWD",
       "cost": 15.8,
-      "xp": 6.4,
+      "xp": 7.0,
       "horizon_xp": 16.9,
-      "fixture": "CHE (H) [FDR 4]",
+      "fixture": "HUL (H) [FDR 3]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "CHE",
-          "is_home": true,
-          "fdr": 4
-        },
         {
           "gw": 16,
           "opponent": "HUL",
           "is_home": true,
-          "fdr": 2
+          "fdr": 3
         },
         {
           "gw": 17,
@@ -3366,12 +3355,18 @@
         },
         {
           "gw": 18,
+          "opponent": "EVE",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -3383,17 +3378,11 @@
       "name": "Mateta",
       "team": "CRY",
       "position": "FWD",
-      "cost": 6.3,
-      "xp": 5.4,
-      "horizon_xp": 13.8,
-      "fixture": "MUN (H) [FDR 3]",
+      "cost": 6.4,
+      "xp": 5.5,
+      "horizon_xp": 16.4,
+      "fixture": "SUN (A) [FDR 3]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "MUN",
-          "is_home": true,
-          "fdr": 3
-        },
         {
           "gw": 16,
           "opponent": "SUN",
@@ -3408,7 +3397,7 @@
         },
         {
           "gw": 18,
-          "opponent": "-",
+          "opponent": "BOU",
           "is_home": true,
           "fdr": 3
         },
@@ -3417,87 +3406,51 @@
           "opponent": "-",
           "is_home": true,
           "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
         }
       ]
     },
     {
-      "id": 379,
-      "name": "Isak",
-      "team": "LIV",
+      "id": 79,
+      "name": "Evanilson",
+      "team": "BOU",
       "position": "FWD",
-      "cost": 9.4,
-      "xp": 4.8,
-      "horizon_xp": 12.4,
-      "fixture": "LEE (H) [FDR 3]",
+      "cost": 6.8,
+      "xp": 5.2,
+      "horizon_xp": 12.7,
+      "fixture": "COV (H) [FDR 2]",
       "fixtures_5gw": [
         {
-          "gw": 15,
-          "opponent": "LEE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
           "gw": 16,
-          "opponent": "TOT",
+          "opponent": "COV",
           "is_home": true,
-          "fdr": 3
+          "fdr": 2
         },
         {
           "gw": 17,
-          "opponent": "HUL",
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "CRY",
           "is_home": false,
           "fdr": 2
         },
         {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
           "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 271,
-      "name": "Muniz",
-      "team": "FUL",
-      "position": "FWD",
-      "cost": 5.3,
-      "xp": 4.7,
-      "horizon_xp": 12.0,
-      "fixture": "BRE (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "BRE",
-          "is_home": true,
-          "fdr": 3
         },
         {
-          "gw": 16,
-          "opponent": "LEE",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opponent": "BHA",
-          "is_home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -3510,16 +3463,10 @@
       "team": "AVL",
       "position": "FWD",
       "cost": 7.1,
-      "xp": 4.6,
-      "horizon_xp": 10.4,
-      "fixture": "COV (A) [FDR 2]",
+      "xp": 5.0,
+      "horizon_xp": 12.6,
+      "fixture": "CHE (A) [FDR 4]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "COV",
-          "is_home": false,
-          "fdr": 2
-        },
         {
           "gw": 16,
           "opponent": "CHE",
@@ -3534,138 +3481,228 @@
         },
         {
           "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 170,
-      "name": "Emegha",
-      "team": "CHE",
-      "position": "FWD",
-      "cost": 4.9,
-      "xp": 4.5,
-      "horizon_xp": 13.6,
-      "fixture": "MCI (A) [FDR 5]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "MCI",
-          "is_home": false,
-          "fdr": 5
-        },
-        {
-          "gw": 16,
-          "opponent": "AVL",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opponent": "COV",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 194,
-      "name": "Thomas-Asante",
-      "team": "COV",
-      "position": "FWD",
-      "cost": 5.0,
-      "xp": 4.5,
-      "horizon_xp": 11.1,
-      "fixture": "AVL (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "AVL",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "BOU",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 17,
-          "opponent": "CHE",
-          "is_home": true,
-          "fdr": 4
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 346,
-      "name": "Calvert-Lewin",
-      "team": "LEE",
-      "position": "FWD",
-      "cost": 6.3,
-      "xp": 4.5,
-      "horizon_xp": 12.9,
-      "fixture": "LIV (A) [FDR 4]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
           "opponent": "LIV",
-          "is_home": false,
+          "is_home": true,
           "fdr": 4
         },
         {
-          "gw": 16,
-          "opponent": "FUL",
-          "is_home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 17,
-          "opponent": "AVL",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 379,
+      "name": "Isak",
+      "team": "LIV",
+      "position": "FWD",
+      "cost": 9.3,
+      "xp": 4.8,
+      "horizon_xp": 12.5,
+      "fixture": "TOT (H) [FDR 3]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "TOT",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "HUL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "AVL",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
           "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Gyökeres",
+      "team": "ARS",
+      "position": "FWD",
+      "cost": 6.9,
+      "xp": 4.8,
+      "horizon_xp": 11.6,
+      "fixture": "MUN (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "MUN",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "FUL",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Havertz",
+      "team": "ARS",
+      "position": "FWD",
+      "cost": 7.4,
+      "xp": 4.7,
+      "horizon_xp": 11.4,
+      "fixture": "MUN (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "MUN",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "FUL",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "name": "Georginio",
+      "team": "BHA",
+      "position": "FWD",
+      "cost": 5.2,
+      "xp": 4.7,
+      "horizon_xp": 10.1,
+      "fixture": "IPS (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "IPS",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "FUL",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "name": "Kostoulas",
+      "team": "BHA",
+      "position": "FWD",
+      "cost": 5.4,
+      "xp": 4.5,
+      "horizon_xp": 10.0,
+      "fixture": "IPS (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "IPS",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "FUL",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "TOT",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -3679,20 +3716,14 @@
       "position": "FWD",
       "cost": 5.7,
       "xp": 4.4,
-      "horizon_xp": 13.7,
-      "fixture": "BHA (A) [FDR 4]",
+      "horizon_xp": 13.9,
+      "fixture": "NFO (A) [FDR 3]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "BHA",
-          "is_home": false,
-          "fdr": 4
-        },
         {
           "gw": 16,
           "opponent": "NFO",
           "is_home": false,
-          "fdr": 2
+          "fdr": 3
         },
         {
           "gw": 17,
@@ -3702,12 +3733,186 @@
         },
         {
           "gw": 18,
+          "opponent": "MCI",
+          "is_home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "name": "Thiago",
+      "team": "BRE",
+      "position": "FWD",
+      "cost": 7.8,
+      "xp": 4.4,
+      "horizon_xp": 12.3,
+      "fixture": "NEW (H) [FDR 3]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "NEW",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "IPS",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 18,
+          "opponent": "COV",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
           "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 552,
+      "name": "Brobbey",
+      "team": "SUN",
+      "position": "FWD",
+      "cost": 5.6,
+      "xp": 4.2,
+      "horizon_xp": 11.1,
+      "fixture": "CRY (H) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "CRY",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 17,
+          "opponent": "EVE",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "MUN",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 271,
+      "name": "Muniz",
+      "team": "FUL",
+      "position": "FWD",
+      "cost": 5.3,
+      "xp": 3.9,
+      "horizon_xp": 11.1,
+      "fixture": "LEE (A) [FDR 4]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "LEE",
+          "is_home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 17,
+          "opponent": "BHA",
+          "is_home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 18,
+          "opponent": "ARS",
+          "is_home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 634,
+      "name": "Fernandez-Pardo",
+      "team": "NEW",
+      "position": "FWD",
+      "cost": 5.8,
+      "xp": 3.9,
+      "horizon_xp": 9.6,
+      "fixture": "BRE (A) [FDR 4]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "BRE",
+          "is_home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 17,
+          "opponent": "MCI",
+          "is_home": true,
+          "fdr": 4
+        },
+        {
+          "gw": 18,
+          "opponent": "NFO",
+          "is_home": true,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -3720,16 +3925,10 @@
       "team": "CRY",
       "position": "FWD",
       "cost": 5.3,
-      "xp": 4.4,
-      "horizon_xp": 10.5,
-      "fixture": "MUN (H) [FDR 3]",
+      "xp": 3.8,
+      "horizon_xp": 10.3,
+      "fixture": "SUN (A) [FDR 3]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "MUN",
-          "is_home": true,
-          "fdr": 3
-        },
         {
           "gw": 16,
           "opponent": "SUN",
@@ -3744,12 +3943,18 @@
         },
         {
           "gw": 18,
-          "opponent": "-",
+          "opponent": "BOU",
           "is_home": true,
           "fdr": 3
         },
         {
           "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -3757,41 +3962,83 @@
       ]
     },
     {
-      "id": 125,
-      "name": "Georginio",
-      "team": "BHA",
+      "id": 222,
+      "name": "Strand Larsen",
+      "team": "CRY",
       "position": "FWD",
-      "cost": 5.2,
-      "xp": 4.4,
-      "horizon_xp": 10.6,
-      "fixture": "EVE (H) [FDR 3]",
+      "cost": 5.9,
+      "xp": 3.8,
+      "horizon_xp": 9.6,
+      "fixture": "SUN (A) [FDR 3]",
       "fixtures_5gw": [
         {
-          "gw": 15,
-          "opponent": "EVE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
           "gw": 16,
-          "opponent": "IPS",
-          "is_home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 17,
-          "opponent": "FUL",
+          "opponent": "SUN",
           "is_home": false,
           "fdr": 3
         },
         {
+          "gw": 17,
+          "opponent": "ARS",
+          "is_home": true,
+          "fdr": 4
+        },
+        {
           "gw": 18,
-          "opponent": "-",
+          "opponent": "BOU",
           "is_home": true,
           "fdr": 3
         },
         {
           "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 167,
+      "name": "Delap",
+      "team": "NFO",
+      "position": "FWD",
+      "cost": 5.3,
+      "xp": 3.7,
+      "horizon_xp": 9.5,
+      "fixture": "EVE (H) [FDR 3]",
+      "fixtures_5gw": [
+        {
+          "gw": 16,
+          "opponent": "EVE",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 17,
+          "opponent": "MUN",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 18,
+          "opponent": "NEW",
+          "is_home": false,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -3804,16 +4051,10 @@
       "team": "IPS",
       "position": "FWD",
       "cost": 4.9,
-      "xp": 4.4,
+      "xp": 3.6,
       "horizon_xp": 10.9,
-      "fixture": "NEW (H) [FDR 3]",
+      "fixture": "BHA (A) [FDR 4]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "NEW",
-          "is_home": true,
-          "fdr": 3
-        },
         {
           "gw": 16,
           "opponent": "BHA",
@@ -3828,7 +4069,7 @@
         },
         {
           "gw": 18,
-          "opponent": "-",
+          "opponent": "CHE",
           "is_home": true,
           "fdr": 3
         },
@@ -3837,45 +4078,51 @@
           "opponent": "-",
           "is_home": true,
           "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
         }
       ]
     },
     {
-      "id": 222,
-      "name": "Strand Larsen",
-      "team": "CRY",
+      "id": 526,
+      "name": "Solanke",
+      "team": "TOT",
       "position": "FWD",
-      "cost": 5.9,
-      "xp": 4.2,
-      "horizon_xp": 10.0,
-      "fixture": "MUN (H) [FDR 3]",
+      "cost": 5.8,
+      "xp": 3.6,
+      "horizon_xp": 10.6,
+      "fixture": "LIV (A) [FDR 4]",
       "fixtures_5gw": [
         {
-          "gw": 15,
-          "opponent": "MUN",
+          "gw": 16,
+          "opponent": "LIV",
+          "is_home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 17,
+          "opponent": "BOU",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 16,
-          "opponent": "SUN",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opponent": "ARS",
+          "gw": 18,
+          "opponent": "BHA",
           "is_home": true,
           "fdr": 4
         },
         {
-          "gw": 18,
+          "gw": 19,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
         },
         {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -3883,78 +4130,30 @@
       ]
     },
     {
-      "id": 440,
-      "name": "Zirkzee",
-      "team": "MUN",
+      "id": 194,
+      "name": "Thomas-Asante",
+      "team": "COV",
       "position": "FWD",
-      "cost": 5.3,
-      "xp": 4.2,
-      "horizon_xp": 9.7,
-      "fixture": "CRY (A) [FDR 2]",
+      "cost": 5.0,
+      "xp": 3.6,
+      "horizon_xp": 10.3,
+      "fixture": "BOU (A) [FDR 3]",
       "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "CRY",
-          "is_home": false,
-          "fdr": 2
-        },
         {
           "gw": 16,
-          "opponent": "ARS",
-          "is_home": false,
-          "fdr": 5
-        },
-        {
-          "gw": 17,
-          "opponent": "NFO",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 26,
-      "name": "Havertz",
-      "team": "ARS",
-      "position": "FWD",
-      "cost": 7.4,
-      "xp": 4.2,
-      "horizon_xp": 10.9,
-      "fixture": "BOU (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
           "opponent": "BOU",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "MUN",
-          "is_home": true,
+          "is_home": false,
           "fdr": 3
         },
         {
           "gw": 17,
-          "opponent": "CRY",
-          "is_home": false,
-          "fdr": 2
+          "opponent": "CHE",
+          "is_home": true,
+          "fdr": 3
         },
         {
           "gw": 18,
-          "opponent": "-",
+          "opponent": "BRE",
           "is_home": true,
           "fdr": 3
         },
@@ -3963,213 +4162,9 @@
           "opponent": "-",
           "is_home": true,
           "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 106,
-      "name": "Thiago",
-      "team": "BRE",
-      "position": "FWD",
-      "cost": 7.7,
-      "xp": 4.1,
-      "horizon_xp": 11.8,
-      "fixture": "FUL (A) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "FUL",
-          "is_home": false,
-          "fdr": 3
         },
         {
-          "gw": 16,
-          "opponent": "NEW",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opponent": "IPS",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 25,
-      "name": "Gyökeres",
-      "team": "ARS",
-      "position": "FWD",
-      "cost": 6.9,
-      "xp": 4.1,
-      "horizon_xp": 11.0,
-      "fixture": "BOU (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "BOU",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "MUN",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 17,
-          "opponent": "CRY",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 79,
-      "name": "Evanilson",
-      "team": "BOU",
-      "position": "FWD",
-      "cost": 6.8,
-      "xp": 4.0,
-      "horizon_xp": 11.4,
-      "fixture": "ARS (A) [FDR 5]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "ARS",
-          "is_home": false,
-          "fdr": 5
-        },
-        {
-          "gw": 16,
-          "opponent": "COV",
-          "is_home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 17,
-          "opponent": "TOT",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 138,
-      "name": "Kostoulas",
-      "team": "BHA",
-      "position": "FWD",
-      "cost": 5.4,
-      "xp": 3.9,
-      "horizon_xp": 9.9,
-      "fixture": "EVE (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "EVE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "IPS",
-          "is_home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 17,
-          "opponent": "FUL",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 553,
-      "name": "Isidor",
-      "team": "SUN",
-      "position": "FWD",
-      "cost": 5.3,
-      "xp": 3.9,
-      "horizon_xp": 11.1,
-      "fixture": "NFO (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 15,
-          "opponent": "NFO",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 16,
-          "opponent": "CRY",
-          "is_home": true,
-          "fdr": 2
-        },
-        {
-          "gw": 17,
-          "opponent": "EVE",
-          "is_home": false,
-          "fdr": 3
-        },
-        {
-          "gw": 18,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
+          "gw": 20,
           "opponent": "-",
           "is_home": true,
           "fdr": 3
@@ -4177,7 +4172,7 @@
       ]
     }
   ],
-  "briefing": "إليك التقرير التكتيكي المعتمد للجولة 15 الصادر عن محرك التحيين الرياضي (MILP):\n\n---\n\n### 1. التكتيك المعتمد وموقف الترتيب\n* **الاستراتيجية:** هجومية تعويضية (**AGGRESSIVE**) للارتقاء من الترتيب الحالي (10,511,507).\n* **التشكيل المعتمد (3-5-2):** التركيز على تكثيف خط الوسط (5 لاعبين) وفقاً لمخرجات الـ Hindsight التي تُظهر استغلال خط الوسط لـ 36.3% من الميزانية لتحقيق أعلى كفاءة نقطية مقابل السعر.\n\n---\n\n### 2. التحليل الرياضي والتكتيكي للتبديلات\n* **التبديل المعتمد:** 🔴 بيع **Alysson** (AVL) ──► 🟢 شراء **Barnes** (NEW) [السعر: £6.4m].\n* **تكلفة التبديل:** **0- نقطة** (التزام تام بالانضباط ومنع نزيف السوالب).\n* **الصافي المتوقع (Net xP Gain):** **+1.58 نقطة**.\n* **التبرير التكتيكي (أفق 3 جولات):**\n  1. **الفرق المباشر في xP:** يمنح Barnes مكسباً فورياً في الجولة (5.8 xP مقابل 4.2 xP لـ Alysson).\n  2. **جدول المواجهات:** يبدأ Barnes بمواجهة سهلة للغاية ضد **IPS (A) [FDR 2]**، يليها مواجهتان متوازنتان ضد BRE (A) [4] ثم MCI (H) [4]، مما يضمن مشاركة هجومية مرتفعة فورية.\n\n---\n\n### 3. مبررات شارة القيادة (C) والنائب (VC)\n* **الكابتن (C): B.Fernandes (MUN)**\n  * **المواجهة:** ضد **CRY (A)** [مواجهة سهلة: **FDR 2**].\n  * **النقاط المتوقعة (xP):** **6.1**.\n  * **التبرير:** على الرغم من أن Haaland يمتلك xP أعلى بفارق بسيط، إلا أن قاعدة البيانات التاريخية ترجح كفة المواجهات ذات FDR <= 2. يمتلك فرنانديز مواجهة سهلة خارج الأرض، وهو المحرك الأساسي لصناعة وتسجيل الأهداف في فريقه.\n\n* **نائب الكابتن (VC): Haaland (MCI)**\n  * **المواجهة:** ضد **CHE (H)** [مواجهة صعبة: **FDR 4**].\n  * **النقاط المتوقعة (xP):** **6.4** (الأعلى في الفريق).\n  * **التبرير:** يملك أعلى أفق نقطي مطلق في التشكيلة ويلعب على أرضه (Home)، لكن تم وضعه كـ (VC) بسبب صعوبة مواجهة تشيلسي نسبياً (FDR 4).\n\n---\n\n### 4. استراتيجية الخواص وإدارة الميزانية\n* **الرصيد المتبقي:** **£0.4m**.\n* **وضع الخواص (Use-It-Or-Lose-It):**\n  * الخواص المتاحة: Wildcard (2), Free Hit (1), Triple Captain (1).\n  * **التوصية:** **الاحتفاظ بالخواص**. عدم تفعيل أي خاصية في الجولة 15، وتأجيلها للجولات المزدوجة والمقاطعة (DGW/BGW) القادمة لتعظيم العائد الرياضي، مع مراعاة الموعد النهائي لخاصية النصف الأول قبل الجولة 19.\n\n---\n\n### 📊 الخلاصة التنفيذية (Executive Summary)\n1. **التشكيلة الأساسية (3-5-2):** Tzolakis | De Cuyper, Hill, Van Hecke | B.Fernandes (C), Rudoni, Barnes, Wirtz, Tavernier | Haaland (VC), N.Jackson.\n2. **التبديل:** إدخال Barnes بدلاً من Alysson بدون أي خصم نقاط (0-).\n3. **القيادة:** إعطاء الشارة لـ **B.Fernandes** لتفوق المواجهة (FDR 2)، وجعل **Haaland** نائباً (VC).\n4. **الخواص:** مُجمّدة للجولات المزدوجة المقبلة.",
+  "briefing": "### التقرير التكتيكي للجولة رقم 16 - FPL Elite AI Manager\n\n#### 1. التكتيك المعتمد وموقف الترتيب\n* **الاستراتيجية:** هجومي تعويضي (AGGRESSIVE) للتعامل مع الترتيب الحالي (10,362,430).\n* **الانضباط المالي والتكتيكي:** الرصيد المتاح £0.3m. تم اعتماد تكتيك الاستقرار لحماية هيكل الفريق وعدم هدر أي نقاط في سوالب (-4) غير مبررة، استناداً إلى نموذج النقاط المتوقعة (Multi-Horizon xP).\n\n---\n\n#### 2. التحليل الرياضي والتكتيكي للتبديلات\n* **قرار التبديل:** لا توجد تبديلات لهذه الجولة (0 نقطة تكلفة)، مع ترحيل التبديل المجاني لتعزيز المرونة للأفق القريب.\n* **التبرير الرياضي:** غياب أي إصابات مؤثرة أو فوارق رياضية ضخمة تبرر كسر الانضباط أو المجازفة بخصم النقاط. تم تجاهل محفزات السوق العرضية والتركيز على استقرار التشكيلة الحالية (3-4-3) التي تضمن عوائد متوقعة متوازنة عبر الخطوط.\n\n---\n\n#### 3. مبررات شارة القيادة (C) والنائب (VC)\n* **الكابتن (C):** **Haaland** (فريقه: **MCI** ضد **HUL** (H) [FDR 3]) - **xP: 7.0**\n  * *المبرر:* يتصدر أعلى معدلات النقاط المتوقعة (xP) والنقاط المتوقعة للمساهمات الهجومية (Opta xGI/90)، مع أفضلية اللعب على الملعب البيتي ودعم النموذج الرياضي التاريخي لأفضلية المهاجمين الممتازين.\n* **النائب (VC):** **Tavernier** (فريقه: **BOU** ضد **COV** (H) [FDR 2]) - **xP: 6.2**\n  * *المبرر:* مواجهة على الأرض بـ FDR منخفض (2) ومعدلات xP مرتفعة تؤهله لتغطية أي طارئ يخص الكابتن.\n\n---\n\n#### 4. استراتيجية الخواص وإدارة الميزانية\n* **استراتيجية الخواص:** تماشياً مع قاعدة (Use-It-Or-Lose-It) واقتراب الموعد النهائي لخواص النصف الأول في (GW19)، يوصي النموذج بتفعيل خاصية **Triple Captain (3xc)** على Haaland فوراً للاستفادة القصوى من أفضليته الرقمية وتجنب ضياع الخاصية قبل انتهاء المهلة.\n* **إدارة الميزانية:** الحفاظ على كفاءة الإنفاق في خط الوسط (MID) والهجوم مع استغلال الأصول ذات القيمة السعرية العالية (Budget Efficiency).\n\n---\n\n#### الخلاصة التنفيذية\nيدخل الفريق الجولة الـ 16 بانضباط تام عبر ترحيل التبديلات للحفاظ على الاستقرار وتجنب السوالب، مع تفعيل خاصية الكابتن الثلاثي (3xc) على **Haaland** مستنداً إلى أعلى مؤشرات الـ xP والمواجهة البيتية أمام **HUL**، مدعوماً بتشكيلة أساسية متوازنة بنظام (3-4-3) جاهزة لحصد النقاط وتعزيز مركز الترتيب بكفاءة رياضية مطلقة.",
   "leagues": [],
   "eo_radar": {
     "threats": [
@@ -4224,52 +4219,52 @@
     ],
     "differentials": [
       {
-        "player": "Rudoni",
-        "team": "FPL",
-        "cost": 5.1,
-        "eo": 8,
-        "advantage": "💎 Huge Rank Boost",
-        "xp": 5.97
-      },
-      {
-        "player": "Barnes",
-        "team": "FPL",
-        "cost": 6.4,
-        "eo": 8,
-        "advantage": "💎 Huge Rank Boost",
-        "xp": 5.76
-      },
-      {
         "player": "De Cuyper",
         "team": "FPL",
         "cost": 5.7,
         "eo": 8,
         "advantage": "💎 Huge Rank Boost",
-        "xp": 5.64
-      },
-      {
-        "player": "Wirtz",
-        "team": "FPL",
-        "cost": 8.0,
-        "eo": 8,
-        "advantage": "💎 Huge Rank Boost",
-        "xp": 5.35
+        "xp": 6.49
       },
       {
         "player": "Tavernier",
         "team": "FPL",
-        "cost": 7.0,
+        "cost": 6.9,
         "eo": 8,
         "advantage": "💎 Huge Rank Boost",
-        "xp": 4.84
+        "xp": 6.17
       },
       {
         "player": "Hill",
         "team": "FPL",
-        "cost": 5.8,
+        "cost": 5.9,
         "eo": 8,
         "advantage": "💎 Huge Rank Boost",
-        "xp": 4.62
+        "xp": 6.01
+      },
+      {
+        "player": "Wirtz",
+        "team": "FPL",
+        "cost": 8.1,
+        "eo": 8,
+        "advantage": "💎 Huge Rank Boost",
+        "xp": 5.46
+      },
+      {
+        "player": "Evanilson",
+        "team": "FPL",
+        "cost": 6.8,
+        "eo": 8,
+        "advantage": "💎 Huge Rank Boost",
+        "xp": 5.22
+      },
+      {
+        "player": "N.Jackson",
+        "team": "FPL",
+        "cost": 7.1,
+        "eo": 8,
+        "advantage": "💎 Huge Rank Boost",
+        "xp": 5.04
       }
     ],
     "leagues": [],
@@ -4277,120 +4272,185 @@
   },
   "press_insights": [
     {
+      "player_id": 154,
+      "player_name": "Palmer",
+      "fitness_sentiment": "fit_starter",
+      "minute_multiplier": 1.0,
+      "summary_ar": "كول بالمر جاهز تماماً للمشاركة، ولا توجد أي مخاوف بدنية أو إصابات تمنعه من اللعب بشكل أساسي.",
+      "summary_en": "Cole Palmer is fully fit and available, with no physical concerns or injuries preventing him from starting.",
+      "risk_level": "LOW",
+      "headline_reference": "Win a Cole Palmer signed shirt!"
+    },
+    {
       "player_id": 165,
       "player_name": "João Pedro",
+      "fitness_sentiment": "minor_doubt",
+      "minute_multiplier": 0.75,
+      "summary_ar": "يعاني جواو بيدرو من إصابة طفيفة في الفخذ، وحظوظ مشاركته تقدر بـ 75% مع احتمالية إدارة دقائقه.",
+      "summary_en": "João Pedro is dealing with a thigh injury, giving him a 75% chance of playing with a possibility of managed minutes.",
+      "risk_level": "MEDIUM",
+      "headline_reference": "Thigh injury - 75% chance of playing"
+    },
+    {
+      "player_id": 170,
+      "player_name": "Emegha",
       "fitness_sentiment": "ruled_out",
       "minute_multiplier": 0.0,
-      "summary_ar": "مستبعد تماماً من مواجهة الجولة الحالية بسبب إصابة في الفخذ مع غياب موعد محدد للعودة.",
-      "summary_en": "Ruled out of the upcoming fixture due to a thigh injury with an unknown return date.",
+      "summary_ar": "إيميهغا غائب بسبب إصابة في العضلة الخلفية ولا توجد حتى الآن عودة محددة.",
+      "summary_en": "Emegha is ruled out due to a hamstring injury with an unknown return date.",
       "risk_level": "CRITICAL",
-      "headline_reference": "Official FPL Status: Thigh injury - Unknown return date"
+      "headline_reference": "Hamstring injury - Unknown return date"
+    },
+    {
+      "player_id": 295,
+      "player_name": "McBurnie",
+      "fitness_sentiment": "ruled_out",
+      "minute_multiplier": 0.0,
+      "summary_ar": "ماكبيرني غائب بسبب إصابة في الفخذ ولا توجد موعد محدد لعودته للملاعب.",
+      "summary_en": "McBurnie is ruled out with a thigh injury and has an unknown return date.",
+      "risk_level": "CRITICAL",
+      "headline_reference": "Thigh injury - Unknown return date"
+    },
+    {
+      "player_id": 331,
+      "player_name": "Gudmundsson",
+      "fitness_sentiment": "minor_doubt",
+      "minute_multiplier": 0.75,
+      "summary_ar": "يعاني جودموندسون من كدمة طفيفة، وحظوظ مشاركته تبلغ 75%.",
+      "summary_en": "Gudmundsson is carrying a knock with a 75% chance of playing.",
+      "risk_level": "MEDIUM",
+      "headline_reference": "Knock - 75% chance of playing"
+    },
+    {
+      "player_id": 332,
+      "player_name": "Justin",
+      "fitness_sentiment": "minor_doubt",
+      "minute_multiplier": 0.75,
+      "summary_ar": "جاستن يعاني من كدمة وهناك شكوك خفيفة حول جاهزيته التامة بنسبة 75%.",
+      "summary_en": "Justin is nursing a knock and has a 75% chance of featuring.",
+      "risk_level": "MEDIUM",
+      "headline_reference": "Knock - 75% chance of playing"
     },
     {
       "player_id": 336,
       "player_name": "Okafor",
       "fitness_sentiment": "ruled_out",
       "minute_multiplier": 0.0,
-      "summary_ar": "مستبعد رسميًا للإصابة في الفخذ مع توقعات بالعودة مع بداية شهر يناير.",
-      "summary_en": "Ruled out due to a thigh injury, with an anticipated return date around 1 January.",
+      "summary_ar": "أوكافور مصاب في الفخذ ومن المتوقع عودته في الأول من يناير.",
+      "summary_en": "Okafor has a thigh injury and is expected back on 1 January.",
       "risk_level": "CRITICAL",
-      "headline_reference": "Official FPL Status: Thigh injury - Expected back 1 Jan"
+      "headline_reference": "Thigh injury - Expected back 1 Jan"
     },
     {
-      "player_id": 536,
-      "player_name": "Reinildo",
+      "player_id": 346,
+      "player_name": "Calvert-Lewin",
       "fitness_sentiment": "minor_doubt",
       "minute_multiplier": 0.75,
-      "summary_ar": "تحت المراقبة الطبية إثر انزعاج طفيف مع نسبة جاهزية 75%، يُرجح بدء اللقاء في حال تجاوزه الاختبارات النهائية.",
-      "summary_en": "Flagged with a minor unspecified injury giving him a 75% chance of playing; likely to feature if passed fit before kickoff.",
+      "summary_ar": "كالفيرت-لويس يعاني من كدمة، وتصل نسبة مشاركته إلى 75%.",
+      "summary_en": "Calvert-Lewin is dealing with a knock with a 75% chance of playing.",
       "risk_level": "MEDIUM",
-      "headline_reference": "Official FPL Status: Unspecified injury - 75% chance of playing"
+      "headline_reference": "Knock - 75% chance of playing"
+    },
+    {
+      "player_id": 553,
+      "player_name": "Isidor",
+      "fitness_sentiment": "minor_doubt",
+      "minute_multiplier": 0.75,
+      "summary_ar": "إيزيدور يعاني من إصابة في العضلة الخلفية وفرصة مشاركته تبلغ 75%.",
+      "summary_en": "Isidor is recovering from a hamstring issue with a 75% chance of playing.",
+      "risk_level": "MEDIUM",
+      "headline_reference": "Hamstring injury - 75% chance of playing"
+    },
+    {
+      "player_id": 601,
+      "player_name": "Williams-Barnett",
+      "fitness_sentiment": "ruled_out",
+      "minute_multiplier": 0.0,
+      "summary_ar": "ويليامز-بارنيت يعاني من الإرهاق ومن المتوقع عودته في 26 ديسمبر.",
+      "summary_en": "Williams-Barnett is out due to fatigue and expected back on 26 Dec.",
+      "risk_level": "HIGH",
+      "headline_reference": "Fatigue - Expected back 26 Dec"
     }
   ],
   "press_wire": [
     {
-      "id": 4790184,
-      "title": "Scout Selection: Best Fantasy team for Gameweek 15",
-      "summary": "See the dream FPL line-up for this weekend's matches, featuring players from 10 different clubs",
-      "date": "2026-12-10T13:00:00Z",
-      "url": "https://www.premierleague.com/en/news/4790184",
-      "matched_players": []
-    },
-    {
-      "id": 4790215,
-      "title": "Everything you need for Gameweek 15 of FPL with the latest tips and advice",
-      "summary": "The Scout provides everything you need to know ahead of Saturday's 13:30 GMT deadline",
-      "date": "2026-12-10T08:00:00Z",
-      "url": "https://www.premierleague.com/en/news/4790215",
-      "matched_players": []
-    },
-    {
-      "id": 4790243,
-      "title": "Who is the best FPL captain for Gameweek 15?",
-      "summary": "The Scout analyses the best armband options for this weekend's matches",
-      "date": "2026-12-10T10:00:00Z",
-      "url": "https://www.premierleague.com/en/news/4790243",
-      "matched_players": []
-    },
-    {
-      "id": 4789591,
-      "title": "Buy, keep or sell? What to do with these 12 players in FPL",
-      "summary": "The Scout provides advice on the big dilemmas ahead of Saturday's Gameweek 15 deadline",
-      "date": "2026-12-08T15:00:00Z",
-      "url": "https://www.premierleague.com/en/news/4789591",
-      "matched_players": []
-    },
-    {
-      "id": 4790004,
-      "title": "FPL Overall Cup starts now! See all you need to know",
-      "summary": "Find out your first-round opponent as head-to-head elimination competition begins",
-      "date": "2026-12-10T04:00:00Z",
-      "url": "https://www.premierleague.com/en/news/4790004",
-      "matched_players": []
-    },
-    {
-      "id": 4790799,
-      "title": "Alonso targeting repetition and resilience in Manchester City challenge",
-      "summary": "Xabi Alonso has called on his Chelsea side to demonstrate the resilience and consistency they have been working towards when we take on Manchester City today.",
-      "date": "2026-12-12T09:00:00Z",
-      "url": "https://www.chelseafc.com/en/news/article/alonso-targeting-repetition-and-resilience-in-manchester-city-challenge",
+      "id": 4797609,
+      "title": "Win a Cole Palmer signed shirt!",
+      "summary": "Cole Palmer has already provided countless unforgettable moments in Chelsea blue. Now one lucky supporter can own a special piece of memorabilia signed by our No.10.",
+      "date": "2026-12-19T07:00:00Z",
+      "url": "https://www.chelseafc.com/en/news/article/win-a-cole-palmer-signed-shirt-web",
       "matched_players": [
-        "hall"
+        "palmer"
       ]
     },
     {
-      "id": 4790795,
-      "title": "BOSS DISCUSSES TRIP TO QMC",
-      "summary": "Boss discusses visit to QMC Reds visit as part of Home For Christmas campaign Glasner speaking ahead of Sunderland test Oliver Glasner highlighted the importance of letting children forget their circumstances for a few minutes after the Nottingham Forest Head Coach and members of the Men’s First Team visited the Queen’s Medical Centre to spread the festive cheer. Speaking in the build-up to the Reds’ Premier League clash with Sunderland at the Stadium of Light, the boss discussed his and his players’ trip to the QMC this week to deliver presents and spend time with the children as part of the club’s Home For Christmas initiative. The Forest boss expressed a desire to make visits such as this more often, as well as underlining the importance of the visit. “It’s very important. To be honest, I think we should do it more often. “We were there for two hours. How many smiles we could see on the faces of the children especially, and also their parents, giving them some minutes where they can forget where they are. “For this, it is worth spending this time because you can see how you can have a massive impact. We gave them some Nottingham Forest gifts and they are just enjoying it and talking and laughing. “It feels that for these minutes we are there, they forget the circumstances and that was a great experience for all of us.”",
-      "date": "2026-12-12T09:00:00Z",
-      "url": "https://www.nottinghamforest.co.uk/news/2026/december/12/boss-discusses-trip-to-qmc/",
-      "matched_players": []
-    },
-    {
-      "id": 4790787,
-      "title": "Peixoto | 'We have a great group spirit'",
-      "summary": "Cesar Peixoto says this Wolves group is relishing the challenge of a packed Championship schedule, made easier by their ongoing unbeaten run.",
-      "date": "2026-12-12T08:05:00Z",
-      "url": "https://www.wolves.co.uk/news/mens-first-team/2021211-peixoto-we-have-a-great-group-spirit/",
+      "id": 4797552,
+      "title": "Under-18s narrowly lose out to Derby",
+      "summary": "Sunderland Under-18 suffered a narrow 2-1 defeat against Derby County in the Under-18 Premier League at the Academy of Light. Max Nessling opened the scoring at the hour mark for the Rams before Adam Nelson levelled the game, with Under-18 Lead Coach Fin Lynch ‘really pleased’ with the Young Black Cats’ reaction. But in the final moments of the match, Joseph Connor's strike secured Derby all three points. Following a quiet first half, Lynch’s side almost took the lead just before the break, as an Arron Bowman cross found James Barker, who just couldn’t steer his attempt on target with an outstretched leg. Early in the second period, the Lads attacked once more – substitute Alfie Quinn capped off a driving run with a powerful shot which was saved by Spencer O’Neill, before Kay Munyakazi was denied on the rebound. However, Nessling found the Rams’ opener on 60 minutes, guiding home from a Simeon Fearon cut-back inside the box. Nelson saw a strike from range shoot narrowly over the bar five minutes later, before equalising for Sunderland in the 79th minute. After strong pressure from Barker on Derby’s backline, Nelson picked up the ball and expertly fired home into the bottom-left corner from outside the box. “I was really pleased with how we came back at them,” Lynch said. “I thought we were in full control and scored a very good goal through Adam. Even after that, I thought we were the only team that looked like scoring.” The Lads continued to create opportunities, with Barker coming closest to finding a second Sunderland goal with a low strike tipped wide by O’Neill. But the visitors claimed all three points in injury-time when Connor headed home from Kacey Gill’s corner. Lynch added: “I thought our performance in possession today was really good. I was really pleased with how we got control of the game, how we built, how we played through them, and then disappointed at their goal with more or less the last kick of the game. “There were some bonuses. We got Alfie Quinn on from the Under-16s, then Cena came on too. So, we’re really pleased we’re getting some of the Under-16s in and around the game.\" The Young Lads have a break over the festive period, returning to action with a trip to face Everton Under-18 in early January. “The Lads are going to be on their break now, so they can reset and come back again. Moving forward for the second half of the season, we spoke about organising better for set pieces. “We just need to defend better in our own box but be more clinical in the opposition box because, in between, we dominate games,” the Under-18 Lead Coach added. SAFC: Finley Robertson, Charlie Dolan-Dent, Arron Bowman, Harvey Thompson, Ejiro Akpoguma (Alfie Quinn 45’), Alfie Pollock, Adam Nelson, Matty Burns (C), James Barker, Kay Munyakazi (Cena-Cole Priestley 77’), Bowen Phillips (Jay Matadeen 58’) Unused subs: Josh Jones, Olabanji Odumosu, Sonny Bartle",
+      "date": "2026-12-18T18:57:58Z",
+      "url": "https://www.safc.com/news/2026/december/18/under-18s-narrowly-lose-a/",
       "matched_players": [
-        "hall"
+        "hill",
+        "burn"
       ]
     },
     {
-      "id": 4790789,
-      "title": "City v Chelsea: Live Premier League updates",
-      "summary": "",
-      "date": "2026-12-12T08:00:00Z",
-      "url": "https://www.mancity.com/matchday/fixtures/mens/2026/premier-league/man-city-v-chelsea-12-dec-2026",
+      "id": 4797548,
+      "title": "Training: Heading towards Hull clash",
+      "summary": "Take a look at the best photos as City put the final pieces in place for Saturday's game with Hull...",
+      "date": "2026-12-18T18:30:00Z",
+      "url": "https://www.mancity.com/news/mens/training-gallery-18-december-2026-63933130",
       "matched_players": []
     },
     {
-      "id": 4790506,
-      "title": "Osman eyes Premier League breakthrough",
-      "summary": "The forward scored again on Thursday but has yet to start a Premier League game this season.",
-      "date": "2026-12-12T06:00:00Z",
-      "url": "https://www.brightonandhovealbion.com/media-article/osman-eyes-premier-league-breakthrough",
+      "id": 4797547,
+      "title": "Bjorn feeling 'confident and clear' ahead of tough Brighton clash",
+      "summary": "Nathalie Bjorn says she’s back playing with confidence after a tough year with injuries, and now the defender wants to round off 2026 with victory against Brighton.",
+      "date": "2026-12-18T18:00:00Z",
+      "url": "https://www.chelseafc.com/en/news/article/bjorn-feeling-confident-and-clear-ahead-of-tough-brighton-clash",
       "matched_players": []
+    },
+    {
+      "id": 4797542,
+      "title": "Watch: Antoine Semenyo's Road to Recovery",
+      "summary": "Go behind-the-scenes of Antoine Semenyo's journey through his recent injury and back onto the pitch...",
+      "date": "2026-12-18T18:00:00Z",
+      "url": "https://www.mancity.com/citytv/mens/antoine-semenyo-road-to-recovery-feature-63933033",
+      "matched_players": []
+    },
+    {
+      "id": 4797538,
+      "title": "Liverpool vs Spurs | Every word of Roberto's pre-match press conference",
+      "summary": "Roberto De Zerbi presser gen 10",
+      "date": "2026-12-18T17:16:56Z",
+      "url": "https://www.tottenhamhotspur.com/news/1271749/liverpool-vs-spurs-every-word-of-robertos-pre-match-press-conference",
+      "matched_players": []
+    },
+    {
+      "id": 4797534,
+      "title": "FPL 2026/27: Chelsea Gameweek 16",
+      "summary": "Chelsea have teamed up with Fantasy Football Scout to help bring you hints, tips and advice during the 2026/27 Fantasy Premier League (FPL) season. Scout will be using their expertise to provide advice and gameweek tips which should prove useful in ensuring you win your mini-leagues.",
+      "date": "2026-12-18T17:00:00Z",
+      "url": "https://www.chelseafc.com/en/news/article/fpl-2026-27-chelsea-gameweek-16",
+      "matched_players": []
+    },
+    {
+      "id": 4797521,
+      "title": "Liverpool vs Spurs | How to watch, team news, kit colours, key information",
+      "summary": "JG109177.jpg",
+      "date": "2026-12-18T16:14:17Z",
+      "url": "https://www.tottenhamhotspur.com/news/1271736/liverpool-vs-spurs-how-to-watch-team-news-kit-colours-key-information",
+      "matched_players": []
+    },
+    {
+      "id": 4797510,
+      "title": "Away Fan Guide: Nottingham Forest",
+      "summary": "Sunday 20 December 2026 (2pm KO). Stadium: The City Ground, Pavilion Road, West Bridgford, Nottingham, NG2 5FJ Capacity: 31,212 Website: www.nottinghamforest.co.uk Matchday Updates: Nottingham Forest recommend their social accounts, as follows: Instagram: www.instagram.com/officialnffc/ X: https://x.com/NFFC Tik Tok: https://www.tiktok.com/@officialnffc Facebook: https://www.facebook.com/officialnffc EVERTON FAN ENTRANCES Visiting fans are seated in the Bridgford Stand. Access is Via the Brian Clough Stand car park, approached from Scarrington Road, off Lady Bay Bridge. Away turnstile numbers are 41–53 and will open 90 mins prior to kick-off. Attempting to use your ticket/card at the wrong turnstile will result in failure and delays in you taking your seat. Away supporters are advised to arrive in plenty of time before kick-off to allow for ticket checks, security procedures and entry into the stadium. The majority of turnstiles will close 10 minutes after kick-off. However, some turnstiles will be open until half-time to welcome late-comers. NB: Once you have entered the stadium, you will not be permitted to leave the stadium and re-enter! Everton Travel Stewards will be on hand to help supporters with any issues. For updates from Merseyside Police, follow @MerPolEFC on X. SAFEGUARDING Children under 14 must always be accompanied by an Adult aged 18+ when attending games at the City Ground. Children under 4 are NOT allowed to attend matches at the City Ground on health & safety grounds and will be refused entry. TICKETS Supporters in the visitors’ section will receive a digital ticket, to present at the turnstiles.  If there is an issue with your ticket, you will be directed towards a member of the ‘Here To-Help’ squad for further assistance. Visiting supporters who need to collect tickets can use the Visitors’ Ticket Office Collection Point located next to the away turnstiles and behind the Bridgford Stand, which is open 90mins prior to kick-off and is the place where you will be able to collect any collections or duplicated tickets. Supporters who are collecting tickets will be requested to provide proof of their booking and valid photo ID. Before travelling:   Charge your phone fully.    Open your ticket in Apple Wallet or Google Wallet before reaching the turnstile.    Avoid keeping bank cards or other contactless cards inside the back of your phone case when scanning tickets.    If several tickets are stored on one device, swipe between them and scan each individually.    Hold your phone close to the contactless reader at the turnstile.    A green light indicates a valid adult ticket and amber a concession or junior ticket.    If the reader shows red, or you experience an issue, a steward will be available to assist. TRAVEL A summary of travel options is set out below. Train Nottingham railway station has regular rail services from London, Birmingham, Derby, Leicester, Newark, Grantham, Worksop, Sheffield and Peterborough. The station itself is roughly a 20-minute walk or 10-minute bus ride from The City Ground. Visit www.nationalrail.co.uk for more details. Bus The City Ground is serviced by a number of frequent services from across Nottingham, with the Numbers 5-11 services likeliest to pick-up/drop closest to The City Ground in any direction. For further information on bus options, visit www.nctx.co.uk. Car The City Ground can be accessed quickly and easily from junctions 24 and 26 of the M1. From the north, leave the M1 at junction 26 and follow signs for Nottingham via the A610 Nuthall Road until you meet the A6514 at Western Boulevard. Turn right and follow the A6514 (‘the ring road south’) and join Middleton Boulevard, which becomes Clifton Boulevard after the Queens Medical Centre. Turn right for Riverside P&R if you are heading for the Embankment, or Riverside Way Park & Ride, and follow signs for matchday parking. Continue around the ring road, carrying straight on at the Nottingham Knight Island and the Wheatcroft Island until you reach the Gamston Island. Take the first exit left onto the A6011 (‘Radcliffe Road’) and continue along the A6011 following the road as it bends to the right and continue over Lady Bay Bridge. From the south, leave the M1 at junction 24 and follow the signs to join the A453 towards Nottingham and after passing through Clifton, continue on the A453 following signs for football and cricket traffic. Join the A52 eastbound towards Grantham and carry straight on at the Nottingham Knight Island and the Wheatcroft Island until you reach the Gamston Island. Take the first exit onto the A6011 (‘Radcliffe Road’) and continue along it, following the road as it bends to the right and continue over Lady Bay Bridge. By Tram Regular Trams are available across Nottingham. The closest stop to the City Ground is ‘Meadows Embankment’ (20 minute walk). By Taxi Taxi ranks can be found everywhere around Nottingham City Centre, with the best places to get a cab located on Station Street and Queens Road, which are located at the front and at the rear of Nottingham Train Station. Alternatively use Uber or Bolt directed to The City Ground Parking Fans should be aware that parking at the ground is limited and priority is given to disabled supporters. Please do not park on residential streets around West Bridgford, since controlled parking zones and residents’ parking schemes are enforced on a matchday, which will result in parking tickets. If you plan to drive directly to the stadium then we strongly advise that you park in the approved Nottingham Forest car parks, which are located at: Meadow Lane (Notts County FC) Cattle Market Pay & Display Lady Bay Sports Ground (NG2 5AA) County Hall (Notts County Council Building) Accessible Parking Six Accessible Parking Spaces are available for visiting supporters, priced at £10, available through Everton’s Accessibility team. The away accessible parking spaces are in the Brian Clough Car Park, which is located directly next to the away end, where the gravel ground is level and there are no slopes or dropdown curbs. Alternative Parking: The closest available car park to The City Ground that facilities accessible parking is at Nottingham Rugby Club, where parking is facilitated on a matchday first come, first served. The address is 1 Holme Rd, West Bridgford, Nottingham NG2 5AA. You can find more information by emailing enquiries@nottinghamrugby.co.uk. This is wheelchair accessible and is a half mile from the stadium. Away Fan Pub The Nest – Iremonger Road, Nottingham, NG2 3HU The Nest, at Notts County’s Meadow Lane Stadium, is Nottingham’s dedicated away fan fanzone and will be welcoming Everton supporters. The dedicated away fan venue, a 1,300-capacity indoor and outdoor space, is the closest to the City Ground and is located on the walking route from Nottingham Railway Station to the away end. Open from 10am, it features a giant indoor screen, two large bars and street food. Away supporter parking is available at the Meadow Lane car park for £10 NB: Supporters will be encouraged to leave the venue at around 1.15pm, with a short walk through the Meadow Lane Stadium car park to the away end at the City Ground. Find visitor information, opening details and FAQs at: www.nestnotts.co.uk SEARCHES / BAG POLICY Away supporters are advised to arrive in plenty of time before kick-off to allow for ticket checks, security procedures and entry into the stadium. This can include the presence of sniffer dogs and Police on hand to support the stewarding team. ACCESSIBILITY A comprehensive Access Guide is available HERE. Accessible entrances are located at the Bridgford Stand, near turnstiles 57-59. Visitors requiring wheelchair user space or accessible seating, are, at first, requested to call 0115 982 4388 from 9am to 5pm (Monday to Saturday), or email accessibility@nottinghamforest.co.uk. If you have any questions ahead of your visit, require any information or need assistance on matchday, please get in touch via accessibility@nottinghamforest.co.uk Facilities: The Club provides a range of facilities for disabled supporters, including: Wheelchair viewing: 11 wheelchair bays in away section in the Lower Bridgford Stand. 5 wheelchair bays in Block W2, and 6 wheelchair bays in Block X2. Please be advised that due to the current stadium layout, wheelchair disabled away supporters can only access the stadium via the wheelchair accessible home entrance in the Bridgford (Lower) stand, where they are then escorted to the away section. Should supporters have any queries, or require assistance, please email accessibility@nottinghamforest.co.uk. Nottingham Forest requests that visitors arrive with/provide their own wheelchair for their own comfort. Wheelchair user viewing spaces are also available in Hospitality areas – subject to availability. Ambulant Disabled Seating: Ambulant disabled supporters can occupy any of the available seats in the away section, should they not have any specific seating requirements, however, the most accessible seating is situated in Block X1, Row Q and Row P, seats 85 - 112. Audio Descriptive commentary: Audio Descriptive Commentary is offered free of charge and can be booked by emailing accessibility@nottinghamforest.co.uk or via the club ticket office. Stewards will deliver the headsets to your seat. Accessible toilets: The City Ground has accessible disabled toilet facilities in the home block between Y1 and Y2 next to the away section, which can be used by speaking to one of the helpful stewards. This is a short distance from the away section and due to the current stadium layout, the only accessible toilet facilities suitable for away supporters. Assistance Animals: Guide Dogs and Assistance Dogs are permitted within the Stadium Bowl. Contact the club directly on 0115 982 4388 or by email on accessibility@nottinghamforest.co.uk. GENERAL MATCHDAY INFORMATION Cashless Stadium The City Ground is a cashless stadium, with card or contactless payments only. Food and Drink Alcohol, hot and cold drinks, hot food and snacks are available within the away end kiosks. Pints of lager cost £6.60, cider £6.75 and ale £5.75. Please note there is not a low section at the food and drink counters. Smoking/Vaping The City Ground is a no smoking stadium. Includes the use of e-cigarettes and vaporisers. Flags/Banners Banners will only be permitted into the stadium with express prior notice and permission. Please call 0115 982 4444 for further assistance. Matchday Programme A matchday programme can be purchased from a number of outlets around the stadium. Pitch Encroachment Entering the playing surface without permission is a criminal offence. Those responsible risk Club sanctions, football bans and criminal consequences which can affect employment, education and international travel. Prohibited Items Alcohol, drugs and illegal substances, buggies and prams, large bags, laptops, rucksacks, canned drinks and glass bottles, hazardous items, darts, knives, other potential weapons, drones, face coverings, food (excepting children’s snacks), large lens cameras, laser pens, musical instruments, offensive banners, plastic bottles *in excess of 500ml), selfie sticks, pyrotechnics, explosives, smoke or gas cannisters, umbrellas (except small fold-ups), helmets and video recording equipment. Fan Behaviour & Discrimination Everton has a zero-tolerance approach to discriminatory behaviour or language at matches and while travelling to and from fixtures. The Club’s All Together Now campaign promotes equality, diversity and a football family for everyone. Everton supporters can report discrimination confidentially at: reportit@evertonfc.com Anti-Social Behaviour Nottingham Forest advocates a strict policy of zero-tolerance towards supporters who act or express racist, homophobic or aggressive views towards others. Should you see or hear any behaviours which you believe do not adhere to these policies, text the word FOREST to 80800 on matchday. Your text will be treated in the strictest of confidence. Please enjoy your matchday and stay safe. Thank you for your continued support and for helping protect Everton Football Club’s reputation while making the matchday experience enjoyable for everyone.",
+      "date": "2026-12-18T16:00:00Z",
+      "url": "https://www.evertonfc.com/news/2026/december/18/away-fan-guide-nottingham-forest/",
+      "matched_players": [
+        "hall"
+      ]
     }
   ]
 }
