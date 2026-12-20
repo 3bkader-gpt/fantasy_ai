@@ -63,43 +63,64 @@ class ChipEvaluator:
                     "auto_safe": True
                 })
 
-        # 3. Free Hit / Wildcard
+        # 3. Wildcard & Free Hit
+        # Priority rule: In urgent/end-of-half windows (no Blank GW crisis), Wildcard MUST fire
+        # before Free Hit so the rebuilt squad compounds across multiple remaining GWs while
+        # Free Hit (1-GW horizon) is saved for the final GW of the half.
         unfit_count = sum(1 for p in squad_15 if not p.is_available)
         blank_count = sum(1 for p in squad_15 if p.next_fixture == "BLANK")
         must_use_now = gws_remaining <= len(avail_names)
+        bgw_emergency = blank_count >= 4
+        fh_available = chips_available.get("freehit", 0) > 0
+        wc_available = chips_available.get("wildcard", 0) > 0
 
-        if chips_available.get("freehit", 0) > 0 and (blank_count >= 4 or (unfit_count + blank_count) >= 5 or must_use_now):
-            recs.append({
-                "chip": ChipType.FREE_HIT.value,
-                "reason": (
-                    f"تبقى {gws_remaining} جولات فقط على انتهاء Free Hit النصف الأول (GW{half_end_gw}) — تفعيلها الآن لبناء أفضل تشكيلة جولة واحدة مجاناً."
-                    if must_use_now and blank_count < 4
-                    else f"لديك {blank_count} لاعبين في جولة فراغ (Blank) أو مصابين. تفعيل Free Hit ينقذ جولتك دون المساس بهيكل الفريق المستقبلي."
-                ),
-                "confidence": "VERY HIGH" if blank_count >= 4 else "HIGH",
-                "urgent": urgent or must_use_now,
-                "auto_safe": False
-            })
-
+        wc_rec: Optional[Dict[str, Any]] = None
         idle_bank_trigger = bank >= 10.0 and not any(r.get("chip") == ChipType.BENCH_BOOST.value for r in recs)
-        if chips_available.get("wildcard", 0) > 0 and (unfit_count >= 4 or idle_bank_trigger or must_use_now or (urgent and gws_remaining <= 2)):
+        # Fire Wildcard earlier when both WC and FH are left near the end of the half (e.g. GW17/GW36)
+        wc_urgent_early = urgent and ((fh_available and gws_remaining <= 3) or gws_remaining <= 2)
+        if wc_available and (unfit_count >= 4 or idle_bank_trigger or must_use_now or wc_urgent_early):
             if idle_bank_trigger and unfit_count < 4:
                 wc_reason = (
                     f"لديك £{bank:.1f}m مركونة في البنك لا تشارك في الملعب! تفعيل Wildcard الآن (قبل انتهائها في GW{half_end_gw}) "
                     f"يسمح بضخ كامل الميزانية في نجوم البريميرليج مجاناً بدون أي سوالب."
                 )
-            elif urgent and unfit_count < 4:
-                wc_reason = f"تبقى {gws_remaining} جولات فقط على انتهاء Wildcard النصف الأول (GW{half_end_gw}) — يُنصح بتفعيلها لإعادة هيكلة التشكيلة مجاناً."
+            elif (urgent or must_use_now) and unfit_count < 4:
+                wc_reason = f"تبقى {gws_remaining} جولات فقط على انتهاء Wildcard النصف الأول (GW{half_end_gw}) — يُنصح بتفعيلها مبكراً للاستفادة التراكمية قبل Free Hit."
             else:
                 wc_reason = f"الفريق يعاني من {unfit_count} إصابات وغيابات حرجة. تفعيل Wildcard لإعادة بناء التشكيلة مجاناً هو الإجراء الأمثل."
 
-            recs.append({
+            wc_rec = {
                 "chip": ChipType.WILDCARD.value,
                 "reason": wc_reason,
                 "confidence": "HIGH",
-                "urgent": urgent or idle_bank_trigger,
+                "urgent": urgent or must_use_now or idle_bank_trigger,
                 "auto_safe": False
-            })
+            }
+
+        fh_rec: Optional[Dict[str, Any]] = None
+        if fh_available and (bgw_emergency or (unfit_count + blank_count) >= 5 or must_use_now):
+            fh_rec = {
+                "chip": ChipType.FREE_HIT.value,
+                "reason": (
+                    f"تبقى {gws_remaining} جولات فقط على انتهاء Free Hit النصف الأول (GW{half_end_gw}) — تفعيلها الآن لبناء أفضل تشكيلة جولة واحدة مجاناً."
+                    if must_use_now and not bgw_emergency
+                    else f"لديك {blank_count} لاعبين في جولة فراغ (Blank) أو مصابين. تفعيل Free Hit ينقذ جولتك دون المساس بهيكل الفريق المستقبلي."
+                ),
+                "confidence": "VERY HIGH" if bgw_emergency else "HIGH",
+                "urgent": urgent or must_use_now,
+                "auto_safe": False
+            }
+
+        if bgw_emergency:
+            if fh_rec:
+                recs.append(fh_rec)
+            if wc_rec:
+                recs.append(wc_rec)
+        else:
+            if wc_rec:
+                recs.append(wc_rec)
+            if fh_rec:
+                recs.append(fh_rec)
 
         # Determine if a safe chip (bboost / 3xc) should be auto-activated on set_lineup
         auto_activate_chip = None

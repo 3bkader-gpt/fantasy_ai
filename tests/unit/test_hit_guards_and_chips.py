@@ -118,3 +118,36 @@ def test_prediction_logger_roundtrip(tmp_path):
     assert report["sample_size_60m"] == 15
     assert report["mae"] < 0.6
 
+
+def test_chip_evaluator_wildcard_before_freehit_both_halves():
+    squad = _make_squad()
+    lineup = LineupSolver().solve(squad)
+    evaluator = ChipEvaluator()
+    chips = {"wildcard": 1, "freehit": 1}
+
+    # GW17 (3 GWs left, WC+FH remaining): fire Wildcard early for multi-GW compounding
+    res_gw17 = evaluator.evaluate(squad_15=squad, lineup=lineup, chips_available=chips, next_gw=17)
+    assert res_gw17["recommended_chip"] == "wildcard"
+
+    # GW18 (2 GWs left, must_use_now for both): Wildcard still takes priority over Free Hit
+    res_gw18 = evaluator.evaluate(squad_15=squad, lineup=lineup, chips_available=chips, next_gw=18)
+    assert res_gw18["recommended_chip"] == "wildcard"
+
+    # GW19 (only Free Hit left): fires Free Hit on final GW of half
+    res_gw19 = evaluator.evaluate(squad_15=squad, lineup=lineup, chips_available={"freehit": 1}, next_gw=19)
+    assert res_gw19["recommended_chip"] == "freehit"
+
+    # Second half GW36 (3 GWs left, WC+FH remaining): same early Wildcard priority applies
+    res_gw36 = evaluator.evaluate(squad_15=squad, lineup=lineup, chips_available=chips, next_gw=36)
+    assert res_gw36["recommended_chip"] == "wildcard"
+
+
+def test_chip_evaluator_freehit_prioritized_in_blank_gw_crisis():
+    squad = _make_squad()
+    for p in squad[:4]:
+        p.next_fixture = "BLANK"
+    lineup = LineupSolver().solve(squad)
+    evaluator = ChipEvaluator()
+    res = evaluator.evaluate(squad_15=squad, lineup=lineup, chips_available={"wildcard": 1, "freehit": 1}, next_gw=18)
+    assert res["recommended_chip"] == "freehit"
+
