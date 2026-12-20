@@ -4,6 +4,7 @@
 
 ### Autonomous Fantasy Premier League Squad Manager Powered by Gemini AI & Mathematical Optimization
 
+[![Live Dashboard](https://img.shields.io/badge/Live-Dashboard-10B981.svg?logo=cloudflare&logoColor=white)](https://fantasy-ai-dashboard.pages.dev)
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![Google Gemini](https://img.shields.io/badge/AI-Gemini%20Flash%20Reasoning-4285F4.svg?logo=google&logoColor=white)](https://ai.google.dev/)
 [![Optimization](https://img.shields.io/badge/Optimization-MILP%20%26%20PuLP-red.svg)](https://coin-or.github.io/pulp/)
@@ -15,7 +16,7 @@
 
 **Linear Programming Solver • Multi-Horizon xP Decay • Press Conference NLP • Autonomous FPL Live Submissions**
 
-[System Architecture](#-system-architecture) • [Core Capabilities](#-core-capabilities) • [Mathematical Optimization](#-mathematical-solver--xp-engine) • [Quick Start](#-installation--quick-start)
+[🌐 Live Dashboard](https://fantasy-ai-dashboard.pages.dev) • [System Architecture](#-system-architecture) • [Core Capabilities](#-core-capabilities) • [Mathematical Optimization](#-mathematical-solver--xp-engine) • [Quick Start](#-installation--quick-start)
 
 </div>
 
