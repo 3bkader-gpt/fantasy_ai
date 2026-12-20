@@ -5,7 +5,6 @@ import requests
 from ...domain.interfaces.fpl_gateway import IFPLGateway
 from ...domain.models.transfer import Transfer
 from ...config import config
-from .authenticator import PlaywrightFPLAuthenticator
 
 logger = logging.getLogger("FPLClient")
 
@@ -307,6 +306,7 @@ class FPLClient(IFPLGateway):
         # 2. Browser Playwright autonomous execution
         if self.email and self.password:
             try:
+                from .authenticator import PlaywrightFPLAuthenticator
                 pw_res = PlaywrightFPLAuthenticator(self.email, self.password).submit_lineup_live(team_id, picks_payload, chip)
                 pw_res["success"] = (pw_res.get("status") == "success")
                 return pw_res
@@ -359,6 +359,7 @@ class FPLClient(IFPLGateway):
         # 2. Browser Playwright autonomous execution
         if self.email and self.password:
             try:
+                from .authenticator import PlaywrightFPLAuthenticator
                 pw_res = PlaywrightFPLAuthenticator(self.email, self.password).submit_transfers_live(team_id, payload)
                 pw_res["success"] = (pw_res.get("status") == "success")
                 return pw_res
