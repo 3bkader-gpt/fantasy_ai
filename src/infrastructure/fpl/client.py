@@ -321,20 +321,74 @@ class FPLClient(IFPLGateway):
             "error": "No valid authentication method (FPL_BEARER_TOKEN or Playwright credentials) configured for live lineup submission."
         }
 
-    def make_transfers(self, team_id: int, transfers: List[Transfer], next_gw: int, chip: Optional[str] = None) -> Dict[str, Any]:
-        if not transfers:
-            return {"status": "noop", "success": True, "message": "No transfers to execute."}
-        payload = {
-            "confirmed": True, "entry": team_id, "event": next_gw,
+    TRANSFER_CHIPS = ("wildcard", "freehit")
+
+    @staticmethod
+    def build_transfer_payload(team_id: int, transfers: List[Transfer], next_gw: int, chip: Optional[str] = None) -> Dict[str, Any]:
+        """Mirrors the official FPL web app: POST /api/transfers/ {chip, entry, event, transfers}.
+
+        NOTE: the legacy boolean keys ("wildcard": true / "freehit": true) are silently IGNORED by FPL,
+        which caused GW17's wildcard to be processed as 10 normal transfers (-32 pts).
+        """
+        return {
+            "chip": chip if chip in FPLClient.TRANSFER_CHIPS else None,
+            "entry": team_id,
+            "event": next_gw,
             "transfers": [{"element_in": t.player_in.id, "element_out": t.player_out.id,
                            "purchase_price": t.player_in.now_cost,
                            "selling_price": t.player_out.selling_price or t.player_out.now_cost} for t in transfers],
-            "wildcard": (chip == "wildcard"), "freehit": (chip == "freehit")
         }
+
+    def _get_chip_status(self, team_id: int, chip: str) -> Optional[Dict[str, Any]]:
+        """Returns the chip entry from authenticated /my-team/ (status_for_entry: proposed/active/played...)."""
+        try:
+            res = self.session.get(f"{config.fpl_my_team_url}/{team_id}/", headers={"Cache-Control": "no-cache"}, timeout=15)
+            if res.status_code == 200:
+                for c in res.json().get("chips", []) or []:
+                    if c.get("name") == chip:
+                        return c
+        except Exception as e:
+            logger.warning(f"Could not read chip status for '{chip}': {e}")
+        return None
+
+    def _chip_registered_in_history(self, team_id: int, chip: str, next_gw: int) -> bool:
+        history = self.get_history_and_chips(team_id)
+        return any(c.get("name") == chip and c.get("event") == next_gw for c in history.get("chips_used", []))
+
+    def make_transfers(self, team_id: int, transfers: List[Transfer], next_gw: int, chip: Optional[str] = None) -> Dict[str, Any]:
+        if not transfers:
+            return {"status": "noop", "success": True, "message": "No transfers to execute."}
+        payload = self.build_transfer_payload(team_id, transfers, next_gw, chip)
         if self.dry_run:
             logger.info(f"[DRY RUN] Transfers simulated for {len(transfers)} player(s).")
             return {"status": "simulated", "success": True, "dry_run": True, "payload": payload}
 
+        if payload["chip"]:
+            # Step 1: activate chip exactly like the FPL site (empty transfers -> chip becomes 'Pending')
+            act = self._post_transfers(team_id, {**payload, "transfers": []})
+            status = self._get_chip_status(team_id, chip)
+            pending = bool(status) and (status.get("is_pending") or status.get("status_for_entry") in ("proposed", "active"))
+            if not act.get("success") or not pending:
+                err = (f"{chip} activation NOT confirmed by FPL (activation={act}, chip_status={status}). "
+                       f"Aborting {len(transfers)} transfer(s) to avoid hits.")
+                logger.error(err)
+                return {"status": "error", "success": False, "error": err}
+            logger.info(f"{chip} is Pending on FPL. Submitting {len(transfers)} transfer(s)...")
+
+        result = self._post_transfers(team_id, payload)
+
+        # Step 3: post-verify chip is really registered for this GW
+        if payload["chip"] and result.get("success"):
+            if not self._chip_registered_in_history(team_id, chip, next_gw):
+                status = self._get_chip_status(team_id, chip)
+                if not (status and (status.get("is_pending") or status.get("status_for_entry") == "active")):
+                    err = f"Transfers accepted but {chip} NOT registered for GW{next_gw} (chip_status={status})."
+                    logger.error(err)
+                    return {"status": "error", "success": False, "error": err}
+            result["chip_verified"] = True
+        return result
+
+    def _post_transfers(self, team_id: int, payload: Dict[str, Any]) -> Dict[str, Any]:
         # 1. Try direct API via Bearer Token if present
         if "x-api-authorization" in self.session.headers:
             headers = {"Content-Type": "application/json; charset=UTF-8", "X-Requested-With": "XMLHttpRequest"}
