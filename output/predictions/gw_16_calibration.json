@@ -1,0 +1,12 @@
+{
+  "gameweek": 16,
+  "sample_size_60m": 204,
+  "mae": 2.342,
+  "rmse": 3.073,
+  "spearman_rho": 0.2751,
+  "predicted_xi_xp": 66.43,
+  "actual_xi_with_cap": 87,
+  "captain_name": "Haaland",
+  "captain_actual_pts": 13,
+  "gk_actual_pts": 8
+}
