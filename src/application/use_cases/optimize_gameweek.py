@@ -333,6 +333,17 @@ class OptimizeGameweekUseCase:
                         f"• الرصيد المتبقي بعد إعادة البناء: £{plan.new_bank:.1f}m"
                     )
                 if trans_res.get("status") != "success" and not trans_res.get("success"):
+                    # Transfers failed -> planned lineup contains players we don't own; re-solve on current squad
+                    try:
+                        from ...infrastructure.optimization.lineup_solver import LineupSolver
+                        enriched_by_id = {p.id: p for p in enriched_players}
+                        owned = [enriched_by_id.get(p.id, p) for p in current_squad]
+                        if len(owned) == 15:
+                            plan.final_lineup = LineupSolver(gold_rule_config=self.gold_rule_config).solve(owned)
+                            plan.transfers = []
+                            logger.warning("Transfers failed: lineup re-optimized on the current (unchanged) squad.")
+                    except Exception as e:
+                        logger.error(f"Fallback lineup re-solve failed: {e}")
                     execution_status["success"] = False
                     execution_status["error"] = trans_res.get("error", "فشل تنفيذ التبديل على موقع FPL")
                     self.notifier.send_message(

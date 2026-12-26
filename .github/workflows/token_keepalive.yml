@@ -24,7 +24,8 @@ jobs:
           python-version: '3.11'
 
       - name: ⚙️ Install Minimal Dependencies
-        run: pip install requests python-dotenv
+        # src.infrastructure.__init__ imports optimization (numpy/pulp/ortools) -> full requirements needed
+        run: pip install -r requirements.txt
 
       - name: 🔄 Refresh & Persist OAuth Tokens
         env:

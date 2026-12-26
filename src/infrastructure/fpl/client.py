@@ -161,6 +161,13 @@ class FPLClient(IFPLGateway):
         return False
 
 
+    @staticmethod
+    def compute_chips_available(chips_used: List[Dict[str, Any]], next_gw: int) -> Dict[str, int]:
+        """FPL 2025/26+: every chip exists once per half (GW1-19, GW20-38); unused first-half chips expire."""
+        lo, hi = (1, 19) if next_gw <= 19 else (20, 38)
+        used = [c.get("name") for c in chips_used if lo <= (c.get("event") or 0) <= hi]
+        return {name: max(0, 1 - used.count(name)) for name in ("wildcard", "freehit", "3xc", "bboost")}
+
     def get_history_and_chips(self, team_id: int) -> Dict[str, Any]:
         url = f"{config.fpl_base_url}/entry/{team_id}/history/"
         try:
@@ -168,15 +175,9 @@ class FPLClient(IFPLGateway):
             if res.status_code == 200:
                 data = res.json()
                 chips_used = data.get("chips", [])
-                used_names = [c.get("name") for c in chips_used]
-                chips_available = {
-                    "wildcard": 2 - used_names.count("wildcard"),
-                    "freehit": 1 - used_names.count("freehit"),
-                    "3xc": 1 - used_names.count("3xc"),
-                    "bboost": 1 - used_names.count("bboost")
-                }
                 current_events = data.get("current", [])
                 latest = current_events[-1] if current_events else {}
+                chips_available = self.compute_chips_available(chips_used, (latest.get("event") or 0) + 1)
                 return {
                     "chips_used": chips_used,
                     "chips_available": chips_available,

@@ -56,3 +56,17 @@ def test_fails_if_chip_missing_after_transfers():
     c._get_chip_status = lambda tid, chip: next(states)
     c._chip_registered_in_history = lambda tid, chip, gw: False
     assert c.make_transfers(1, [_t(1, 2)], 17, "freehit")["success"] is False
+
+
+def test_chips_available_resets_each_half():
+    used = [{"name": "bboost", "event": 12}, {"name": "3xc", "event": 16}]
+    first = FPLClient.compute_chips_available(used, 18)
+    assert first == {"wildcard": 1, "freehit": 1, "3xc": 0, "bboost": 0}
+    second = FPLClient.compute_chips_available(used, 20)
+    assert second == {"wildcard": 1, "freehit": 1, "3xc": 1, "bboost": 1}
+
+
+def test_wildcard_once_per_half():
+    used = [{"name": "wildcard", "event": 18}]
+    assert FPLClient.compute_chips_available(used, 19)["wildcard"] == 0
+    assert FPLClient.compute_chips_available(used, 25)["wildcard"] == 1
