@@ -9,8 +9,8 @@
     "team_value": 102.2,
     "bank": 1.9,
     "free_transfers": 1,
-    "dry_run": true,
-    "last_updated": "2026-12-29T17:22:16.920781Z"
+    "dry_run": false,
+    "last_updated": "2026-12-29T17:30:14.810049Z"
   },
   "formation": "3-5-2",
   "total_xp": 64.4,
@@ -205,7 +205,7 @@
       "team": "LEE",
       "position": "DEF",
       "cost": 4.8,
-      "xp": 5.0,
+      "xp": 4.9,
       "horizon_xp": 18.1,
       "fixture": "HUL (A) [FDR 3]",
       "expected_minutes": 90.0,
@@ -621,7 +621,7 @@
       "team": "HUL",
       "position": "GK",
       "cost": 4.7,
-      "xp": 4.2,
+      "xp": 4.1,
       "horizon_xp": 15.4,
       "fixture": "LEE (H) [FDR 3]",
       "expected_minutes": 90.0,
@@ -861,8 +861,8 @@
       "team": "HUL",
       "position": "GK",
       "cost": 4.7,
-      "xp": 4.2,
-      "horizon_xp": 10.7,
+      "xp": 4.1,
+      "horizon_xp": 10.6,
       "fixture": "LEE (H) [FDR 3]",
       "fixtures_5gw": [
         {
@@ -1785,7 +1785,7 @@
       "team": "LEE",
       "position": "DEF",
       "cost": 4.8,
-      "xp": 5.0,
+      "xp": 4.9,
       "horizon_xp": 12.8,
       "fixture": "HUL (A) [FDR 3]",
       "fixtures_5gw": [
@@ -2667,7 +2667,7 @@
       "team": "CRY",
       "position": "MID",
       "cost": 5.4,
-      "xp": 5.6,
+      "xp": 5.5,
       "horizon_xp": 14.1,
       "fixture": "BOU (H) [FDR 3]",
       "fixtures_5gw": [
@@ -2746,48 +2746,6 @@
       ]
     },
     {
-      "id": 68,
-      "name": "Tavernier",
-      "team": "BOU",
-      "position": "MID",
-      "cost": 6.7,
-      "xp": 5.4,
-      "horizon_xp": 12.9,
-      "fixture": "CRY (A) [FDR 2]",
-      "fixtures_5gw": [
-        {
-          "gw": 18,
-          "opponent": "CRY",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 19,
-          "opponent": "AVL",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 20,
-          "opponent": "BHA",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 21,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 22,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
       "id": 157,
       "name": "Estêvão",
       "team": "CHE",
@@ -2814,6 +2772,48 @@
           "opponent": "CRY",
           "is_home": false,
           "fdr": 2
+        },
+        {
+          "gw": 21,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 22,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Tavernier",
+      "team": "BOU",
+      "position": "MID",
+      "cost": 6.7,
+      "xp": 5.4,
+      "horizon_xp": 12.9,
+      "fixture": "CRY (A) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 18,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
+          "opponent": "AVL",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "BHA",
+          "is_home": false,
+          "fdr": 4
         },
         {
           "gw": 21,
@@ -2914,48 +2914,6 @@
       ]
     },
     {
-      "id": 183,
-      "name": "Rudoni",
-      "team": "COV",
-      "position": "MID",
-      "cost": 5.0,
-      "xp": 5.3,
-      "horizon_xp": 13.3,
-      "fixture": "BRE (H) [FDR 3]",
-      "fixtures_5gw": [
-        {
-          "gw": 18,
-          "opponent": "BRE",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 19,
-          "opponent": "LIV",
-          "is_home": false,
-          "fdr": 4
-        },
-        {
-          "gw": 20,
-          "opponent": "IPS",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 21,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 22,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
       "id": 53,
       "name": "Manzambi",
       "team": "AVL",
@@ -2982,6 +2940,48 @@
           "opponent": "EVE",
           "is_home": false,
           "fdr": 3
+        },
+        {
+          "gw": 21,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 22,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
+      "id": 183,
+      "name": "Rudoni",
+      "team": "COV",
+      "position": "MID",
+      "cost": 5.0,
+      "xp": 5.3,
+      "horizon_xp": 13.3,
+      "fixture": "BRE (H) [FDR 3]",
+      "fixtures_5gw": [
+        {
+          "gw": 18,
+          "opponent": "BRE",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 19,
+          "opponent": "LIV",
+          "is_home": false,
+          "fdr": 4
+        },
+        {
+          "gw": 20,
+          "opponent": "IPS",
+          "is_home": false,
+          "fdr": 2
         },
         {
           "gw": 21,
@@ -3444,48 +3444,6 @@
           "opponent": "EVE",
           "is_home": false,
           "fdr": 3
-        },
-        {
-          "gw": 21,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 22,
-          "opponent": "-",
-          "is_home": true,
-          "fdr": 3
-        }
-      ]
-    },
-    {
-      "id": 165,
-      "name": "João Pedro",
-      "team": "CHE",
-      "position": "FWD",
-      "cost": 7.7,
-      "xp": 5.1,
-      "horizon_xp": 12.9,
-      "fixture": "IPS (A) [FDR 2]",
-      "fixtures_5gw": [
-        {
-          "gw": 18,
-          "opponent": "IPS",
-          "is_home": false,
-          "fdr": 2
-        },
-        {
-          "gw": 19,
-          "opponent": "NEW",
-          "is_home": true,
-          "fdr": 3
-        },
-        {
-          "gw": 20,
-          "opponent": "CRY",
-          "is_home": false,
-          "fdr": 2
         },
         {
           "gw": 21,
@@ -4048,6 +4006,48 @@
       ]
     },
     {
+      "id": 165,
+      "name": "João Pedro",
+      "team": "CHE",
+      "position": "FWD",
+      "cost": 7.7,
+      "xp": 3.7,
+      "horizon_xp": 9.8,
+      "fixture": "IPS (A) [FDR 2]",
+      "fixtures_5gw": [
+        {
+          "gw": 18,
+          "opponent": "IPS",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 19,
+          "opponent": "NEW",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 20,
+          "opponent": "CRY",
+          "is_home": false,
+          "fdr": 2
+        },
+        {
+          "gw": 21,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        },
+        {
+          "gw": 22,
+          "opponent": "-",
+          "is_home": true,
+          "fdr": 3
+        }
+      ]
+    },
+    {
       "id": 167,
       "name": "Delap",
       "team": "NFO",
@@ -4216,7 +4216,7 @@
       ]
     }
   ],
-  "briefing": "### التقرير التكتيكي لجولة الحسم (GW18)\n\n#### 1. التكتيك المعتمد وموقف الترتيب\n* **الترتيب الحالي:** 10,109,360\n* **الاستراتيجية:** هجومي تعويضي (AGGRESSIVE) مع الالتزام الصارم بالانضباط الرياضي وموازنة العائد المتوقع (xP) مقابل تكلفة التبديلات.\n\n---\n\n#### 2. التحليل الرياضي والتكتيكي للتبديلات\nاعتمدنا استراتيجية دقيقة لتعظيم النقاط المتوقعة على أفق الجولات القادمة، وجاءت التبديلات كالتالي:\n* **Trafford (LEE) ──► Balcombe (BRE):** تدعيم مركز حراسة المرمى باستثمار ذكي ($4.0m) مع جدول مرن يجمع بين مباريات قوية ومواجهات مواتية (COV (A)، CRY (H)).\n* **Thomas (COV) ──► Egan (HUL):** استبدال مدافع بمدافع بجدول متوازن (LEE (H)، SUN (A)) وبكفاءة سعرية عالية ($3.9m).\n* **O.Dango (BRE) ──► Szoboszlai (LIV):** قفزة نوعية في خط الوسط لاستغلال جدول ليفربول (AVL (A)، COV (H)، SUN (A)) وعائد هجومي متوقع أفضل ($6.9m).\n* **Akpom (IPS) ──► Barry (EVE):** جلب مهاجم إيفرتون ($5.7m) للاستفادة من تحسن الجدول القريب (COV (A)، BRE (H)).\n* **الانضباط المالي:** تمت العمليات **بدون أي خصم للسوالب (-0)**، حفاظاً على رصيد النقاط وتجنب نزيف الـ Hits غير المبرر.\n\n---\n\n#### 3. مبررات شارة القيادة (C) والنائب (VC)\n* **الكابتن (C): B.Fernandes (MUN)**\n  * **المواجهة:** ضد SUN (H) [FDR 2]\n  * **النقاط المتوقعة (xP):** 6.8\n  * **المبرر:** اجتماع عامل الأرض مع خصم مصنف بدرجة سهولة منخفضة (FDR 2) يجعل من صانع ألعاب مانشستر يونايتد الخيار الأبرز والأكثر أماناً وعائدًا هجوميًا بناءً على الـ xP.\n* **النائب (VC): Haaland (MCI)**\n  * **المواجهة:** ضد EVE (A) [FDR 3]\n  * **النقاط المتوقعة (xP):** 6.9\n  * **المبرر:** أعلى رقم xP في التشكيلة، ومخاطر غيابه طفيفة مقارنة بعائده الانفجاري المتوقع حتى خارج الأرض.\n\n---\n\n#### 4. استراتيجية الخواص وإدارة الميزانية\n* **الخواص المتاحة:** Wildcard (1)، Free Hit (1).\n* **التوصية:** نظراً لوجود خاصية **Free Hit** و اقتراب موعد انتهاء خواص النصف الأول في الجولة (GW19)، يُنصح بالاحتفاظ بها لجولة التدوير الكبرى القادمة وعدم حرقها الآن، مع توجيه التركيز الكامل لتحقيق أقصى استفادة من التشكيلة الأساسية الحالية (3-5-2) برصيد متبقي £1.9m.\n\n---\n\n#### الخلاصة التنفيذية\nيدخل الفريق الجولة الـ 18 بتشكيلة متوازنة وهجومية تعتمد على كفاءة خط الوسط وهدافين بجدول مباريات مواتٍ. تم تنفيذ التبديلات الأربعة بعناية ودون أي سالب، مع منح شارة القيادة لـ B.Fernandes على ملعبه ضد سندرلاند لاستغلال سهولة المواجهة (FDR 2). الحفاظ على خواص Wildcard و Free Hit للجولة القادمة (GW19) يمثل الخطوة الاستراتيجية الأصح لتعظيم النقاط قبل نهاية النصف الأول.",
+  "briefing": "### التقرير التكتيكي لجولة 18: الفانتازي الدوري الإنجليزي\n\n#### 1. التكتيك المعتمد وموقف الترتيب\n* **الاستراتيجية:** هجومي تعويضي (AGGRESSIVE) لحماية وتطوير الترتيب (10,109,360).\n* **إدارة الميزانية والتكلفة:** رصيد بنكي £1.9m، مع تكلفة تبديلات (-0 نقطة) وصافي زيادة متوقعة (+0.97 نقطة). تم الالتزام بانضباط التبديلات وتجنب السوالب (-4) لعدم وجود مبرر رياضي ضخم على أفق 3 جولات يستدعي ذلك.\n\n---\n\n#### 2. التحليل الرياضي والتكتيكي للتبديلات\nتم تنفيذ التبديلات بدقة رياضية بناءً على العائد المتوقع (xP) وجداول الخصوم على أفق 3 جولات:\n* **Trafford (GK - LEE)** ──► **Balcombe (GK - BRE):** بيع حارس ليدز وشراء حارس برينتفورد (£4.0m) للاستفادة من جدول مرن يجمع بين مواجهتي (COV A, CRY H بـ FDR 2).\n* **Thomas (DEF - COV)** ──► **Egan (DEF - HUL):** تعزيز الخط الخلفي بمدافع هال سيتي (£3.9m) بجدول يضم (LEE H, SUN A, NFO A بـ FDR 3).\n* **O.Dango (MID - BRE)** ──► **Szoboszlai (MID - LIV):** تفعيل الاستثمار في وسط ليفربول (£6.9m - xP 4.9) مستفيداً من جدول يواجه خلاله (AVL A, COV H [FDR 2], SUN A).\n* **Akpom (FWD - IPS)** ──► **Barry (FWD - EVE):** جلب مهاجم إيفرتون (£5.7m - xP 4.3) تحضيراً لمواجهة (COV A [FDR 2]).\n\n---\n\n#### 3. مبررات شارة القيادة (C) والنائب (VC)\n* **الكابتن (C): B.Fernandes (فريقه: MUN | خصمه: SUN (H) [FDR 2] - xP: 6.8)**\n  * **المبرر:** اجتماع ميزة اللعب على الأرض (Home) مع خصم سهل (FDR 2) وأعلى معدل نقاط متوقعة (xP) يجعله الخيار الرياضي الأمثل لشارة القيادة وفقاً لقواعد البيانات.\n* **النائب (VC): Haaland (فريقه: MCI | خصمه: EVE (A) [FDR 3] - xP: 6.9)**\n  * **المبرر:** أعلى رقم xP مطلق في التشكيلة (6.9)، ليشكل تأميناً استراتيجياً موثوقاً في حال عدم مشاركة الكابتن الأساسي.\n\n---\n\n#### 4. استراتيجية الخواص وإدارة الفريق\n* **الخواص المتاحة:** Wildcard (متاح) | Free Hit (متاح).\n* **التوصية:** نظراً لبقاء جولتين فقط على انتهاء خواص النصف الأول (GW19)، يجب الحذر وعدم إهدارها عشوائياً، مع دراسة تفعيل Free Hit أو Wildcard في الجولة القادمة (GW19) كفرصة أخيرة للاستفادة القصوعة قبل إعادة تعيين الخواص.\n\n---\n\n#### الخلاصة التنفيذية\nيدخل الفريق هذه الجولة بتشكيل متوازن (3-5-2) مدعوم بتبديلات مدروسة بدون أي سالب (-4)، مع تركيز شارة القيادة على B.Fernandes أمام سسانرلاند (H) استناداً لمعيار الأرض وسهولة الخصم (FDR 2). الأولوية المطلقة الآن هي الانضباط التكتيكي ومراقبة نافذة انتهاء خواص النصف الأول في GW19 لتعظيم العائد التراكمي.",
   "leagues": [],
   "eo_radar": {
     "threats": [
@@ -4308,7 +4308,7 @@
         "cost": 4.8,
         "eo": 8,
         "advantage": "💎 Huge Rank Boost",
-        "xp": 4.95
+        "xp": 4.94
       }
     ],
     "leagues": [],
@@ -4320,119 +4320,41 @@
       "player_name": "Alysson",
       "fitness_sentiment": "minor_doubt",
       "minute_multiplier": 0.75,
-      "summary_ar": "أكد المدرب اوناي ايمري أنه سيتم تقييم حالة اللاعب أليسون غداً بعد غيابه عن المباراة الأخيرة بسبب الإصابة، وهناك شكوك حول جاهزيته.",
-      "summary_en": "Unai Emery confirmed that Alysson will be assessed on matchday regarding his fitness after missing the Boxing Day clash.",
+      "summary_ar": "يعاني من إصابة غير محددة مع احتمالية مشاركة بنسبة 75%.",
+      "summary_en": "Carrying an unspecified injury with a 75% chance of playing.",
       "risk_level": "MEDIUM",
-      "headline_reference": "Alysson and Lindelof to be assessed ahead of Villa v Liverpool"
+      "headline_reference": "Unspecified injury - 75% chance of playing"
     },
     {
-      "player_id": 553,
-      "player_name": "Isidor",
-      "fitness_sentiment": "fit_starter",
-      "minute_multiplier": 1.0,
-      "summary_ar": "ألمح المدرب ريجيس لي بريس أن ويلسون إيسيدور جاهز تماماً للبدء أساسياً أمام مانشستر يونايتد بعد مشاركته كبديل في المباراة السابقة.",
-      "summary_en": "Manager Régis Le Bris hinted that Wilson Isidor should be ready to start against Manchester United after featuring off the bench previously.",
-      "risk_level": "LOW",
-      "headline_reference": "Le Bris hints at Le Fee return and Isador start at Man Utd"
+      "player_id": 165,
+      "player_name": "João Pedro",
+      "fitness_sentiment": "minor_doubt",
+      "minute_multiplier": 0.75,
+      "summary_ar": "يعاني من إصابة في الركبة مع احتمالية مشاركة بنسبة 75%.",
+      "summary_en": "Recovering from a knee injury with a 75% chance of playing.",
+      "risk_level": "MEDIUM",
+      "headline_reference": "Knee injury - 75% chance of playing"
+    },
+    {
+      "player_id": 223,
+      "player_name": "Mateta",
+      "fitness_sentiment": "ruled_out",
+      "minute_multiplier": 0.0,
+      "summary_ar": "مصاب في أوتار الركبة وغير متاح للمشاركة حتى إشعار آخر.",
+      "summary_en": "Ruled out due to a hamstring injury with an unknown return date.",
+      "risk_level": "CRITICAL",
+      "headline_reference": "Hamstring injury - Unknown return date"
+    },
+    {
+      "player_id": 586,
+      "player_name": "Mendy",
+      "fitness_sentiment": "minor_doubt",
+      "minute_multiplier": 0.75,
+      "summary_ar": "يعاني من إصابة في الفخذ مع احتمالية مشاركة بنسبة 75%.",
+      "summary_en": "Carrying a thigh injury with a 75% chance of playing.",
+      "risk_level": "MEDIUM",
+      "headline_reference": "Thigh injury - 75% chance of playing"
     }
   ],
-  "press_wire": [
-    {
-      "id": 4809596,
-      "title": "Training pics: Stepping up for Sunderland",
-      "summary": "Scroll down for the latest images from Carrington as the Reds prepare for our final match of 2026.",
-      "date": "2026-12-29T17:00:00Z",
-      "url": "https://www.manutd.com/en/news/training-pics-from-carrington-ahead-of-sunderland-dec-2026",
-      "matched_players": []
-    },
-    {
-      "id": 4809580,
-      "title": "FOREST PREVIEW | CURTAIN COMES DOWN ON 2026 IN NEWCASTLE",
-      "summary": "Forest to see out year in Newcastle Reds looking to return to winning ways Forest searching for first win at St. James’ Park since 2023 For the final time this year, Nottingham Forest are in Premier League action with Newcastle United the Reds’ opponents for the 2026 finale. Defeat last time out against Manchester United at Old Trafford was our first in five matches, though the top 10 places in the Premier League are just seven points away. Before the game against the Red Devils, our last defeat came in late October. The Magpies meanwhile slipped to defeat against Manchester City at St. James’ Park last time out after overcoming Brentford 4-1 the previous week. In total there have been 121 competitive fixtures between the clubs since 1898 with Forest winning 35 of those and 28 ending in draws. The remaining 58 have gone in the Magpies’ favour. Our last league win away at Newcastle came in December 2023 when Chris Wood’s hat-trick set Forest on the way to a 3-1 win. Our opponents Newcastle sit 10th in the Premier League having lost just two of their last eight games on the back of their narrow defeat to City last time out. The other loss was a sore one on Tyneside with Sunderland claiming all three points in the Tyne-Wear derby. There have been some memorable results in there too though for Matthias Jaissle’s side; wins on the road against high-flyers Brentford and Brighton & Hove Albion, coupled with a 2-1 win on home soil against Manchester United and a point against the champions Arsenal have led to a steady spell for the Magpies. Three losses from six games between mid-September and early November are the only reason Newcastle aren’t sitting in the top three going into this contest. The key OPTA stats & facts Newcastle have lost just one of their 16 Premier League games against Nottingham Forest (W11 D4), a 3-1 home loss in December 2023. Nottingham Forest have lost nine of their last 10 away league games against Newcastle, winning the other 3-1 in December 2023. Newcastle won their final league game in both 2024 (2-0 v Man Utd) and 2025 (3-1 v Burnley), last doing so in three consecutive calendar years between 1972 and 1974. Nottingham Forest have won their final league game of the year on just one of the last six occasions it’s been away from home (D2 L3), though that victory did come in their most recent such match in 2024 (2-0 at Everton). Newcastle have lost nine Premier League home games in 2026, eight of them by a single goal. Defeat against Nottingham Forest would see them lose 10 home league games in a calendar year for the first time since 1957. Nottingham Forest have just two clean sheets in their last 21 Premier League games, both in home 0-0 draws against Spurs in September and Brighton earlier this month. Since the start of May, the only ever-present side with fewer than Forest’s two is Crystal Palace (1). Nottingham Forest have a shot conversion ratio of just 6.5% in the Premier League this season, the lowest since Norwich City in 2021/22 (6.2%). Since 2009-10, all nine teams with a conversion as low as 6.5% have been relegated. Nottingham Forest manager Oliver Glasner has lost both of his Premier League away games against Newcastle by an aggregate score of 7-0. Newcastle’s Jacob Murphy has been involved in six goals in his last six Premier League starts (2 goals, 4 assists) – he needs one assist to level Alan Shearer (35) in second place for the Magpies in Premier League history, with Nolberto Solano assisting the most (54). Only Bruno Fernandes (239) and Dominik Szoboszlai (165) have been involved in more Premier League shots than Nottingham Forest’s Morgan Gibbs-White in 2026 (159 – 84 shots, 75 chances created). Team news Oliver Glasner confirmed Xaver Schlager, Daniel Muñoz and Jair Cunha are nursing knocks sustained over the last few weeks. However, Nicolás Domínguez is available, only missing the trip to Manchester United after sitting out the last 10 weeks. For Newcastle, Malick Thiaw is a doubt after being forced off against Manchester City. Tino Livramento is out through injury, as is goalkeeper Ewen Jaouen. Yoane Wissa could return to their matchday squad after suspension. What they're saying “It would be brilliant when we have a clean sheet against Nottingham. “You make the statistics from January on? It's difficult for me to have any influence (before I arrived). I just hope that we are showing great defensive work against Nottingham and then we can hopefully make the clean sheet the first time this (season).” Oliver Glasner's preview Kit confirmations The Reds will see out the year in our traditional home kit at St. James’ Park, sporting Garibaldi shirts and socks accompanied by white shorts. Our starting goalkeeper will be in all blue in the north east. Newcastle will be in black and white, and their goalkeeper in yellow. Last five against Newcastle United 10/05/2026 – Forest 1-1 Newcastle United 05/102/2025 – Newcastle United 2-0 Forest 23/02/2025 – Newcastle United 4-3 Forest 10/11/2024 – Forest 1-3 Newcastle United 28/08/2024 – Forest 1-1 Newcastle United (Newcastle won on penalties) Previous meeting In the middle Simon Hooper will officiate the meeting at St. James’ Park with Adrian Holmes and Richard West the assistant referees. Sam Barrott is the fourth official. Tony Harrington is on VAR duty and Lee Betts is the assistant VAR.",
-      "date": "2026-12-29T16:00:00Z",
-      "url": "https://www.nottinghamforest.co.uk/news/2026/december/29/forest-preview---curtain-comes-down-on-2026-in-newcastle/",
-      "matched_players": [
-        "trafford",
-        "szoboszlai",
-        "gibbs-white"
-      ]
-    },
-    {
-      "id": 4809578,
-      "title": "Ticket Forwarding: Arsenal",
-      "summary": "Fans are reminded that the ticket forwarding deadline for Wednesday's Premier League fixture against Arsenal is 4:30pm on matchday. 2026/27 Season Ticket Holders are advised that they can forward their tickets onto other supporters for our upcoming Premier League fixtures against Arsenal, Wednesday 30th December, kick-off 7:30pm. Supporters are reminded that they must have added their intended recipient to their Friends & Family Network in order to forward tickets, further information on how to do so can be found here. Ticket forwarding will be available until 3 hours prior to kick-off on matchday. The deadline for Fulham v Arsenal is 4:30pm on Wednesday 30th December. Further matchday information for Arsenal can be found here. PLEASE NOTE: Any forwarded tickets must have been accepted and downloaded by the recipient before the respective deadline, otherwise they will be returned to their original owner. The Ticket Office will be unable to assist with any ticket forwarding queries on matchday following the deadlines. Further guidance on how to forward your tickets can be found in our step-by-step guides. TICKET FORWARDING GUIDE",
-      "date": "2026-12-29T15:59:00Z",
-      "url": "https://www.fulhamfc.com/news/2026/december/29/ticket-forwarding-arsenal/",
-      "matched_players": []
-    },
-    {
-      "id": 4783480,
-      "title": "WATCH BACK: FPL experts answer your questions on YouTube",
-      "summary": "Two Fantasy experts have discussed the big dilemmas ahead of the 18:00 GMT deadline for GW18",
-      "date": "2026-12-29T16:00:00Z",
-      "url": "https://www.youtube.com/watch?v=YYdco2HQ-Zc",
-      "matched_players": []
-    },
-    {
-      "id": 4809568,
-      "title": "Alonso highlights Rogers’ energy and commitment",
-      "summary": "As Chelsea approach our final game of 2026, Xabi Alonso shared his goals for the new year and picked out the qualities that make Morgan Rogers such an important member of his Blues team.",
-      "date": "2026-12-29T15:00:00Z",
-      "url": "https://www.chelseafc.com/en/news/article/alonso-highlights-rogers-energy-and-commitment",
-      "matched_players": [
-        "rogers"
-      ]
-    },
-    {
-      "id": 4809575,
-      "title": "Emery looks ahead to Liverpool",
-      "summary": "Fixtures Aston Villa Vs. Liverpool - Wed, Dec 30 2026, 20:15 Unai Emery sat down for his pre-Liverpool press conference at Bodymoor Heath on Tuesday afternoon. Aston Villa welcome the Reds to Villa Park on Wednesday evening, for our final outing of 2026. And the boss met with the local and national outlets at his side’s training base the day before the match, to preview the action. Read the key lines from his media briefing below… On progress… “We are progressing. We are improving and we are getting better numbers than the beginning [of] the season, and comparing as well, how we were drawing a lot of matches two months ago. Not losing, but a lot of a lot of matches drawing. “So now, some victories like we achieved the last matches, of course, are giving us confidence, to have very good challenges in front, being optimistic to get something in this season.” On facing Liverpool... “What a game for our supporters in Villa Park. For us, how they are as well performing more or less with a new coach. “They are not being so, so consistent to be the top positions with Arsenal, close with Manchester City, but they are a favourite to win the trophy in the Premier League. “They have some differences with Arsenal, and I think they will progress to get better. So, how we can face them tomorrow, how we can as well test ourselves with them tomorrow – one of the favourites to be the top four positions – is very important for us. “Until now, we played as well a lot of matches, but not in the position like we are now in the table. Now we are in the table, in the position, we can go higher or we can stop again. “So, tomorrow is a huge test for us. It’s a test comparing how we are with Liverpool, and of course, massive respect for the Premier League, and massive respect for them.” On differences in tactical structure... “We are trying to use our experiences, being positive, to try to keep more or less in our structure – tactically, mentally, individually – but of course, always something different when we have different players. “But, more or less in our structure, how we are feeling can get better in a competitive way. It’s something we are trying to keep. “Of course, it’s different when we can play with one winger like Alysson, like we played with [Leon] Bailey before, or we are playing with John McGinn, it’s different. “And how we are building the structure after it, a little bit can change. But overall, it’s similar. Overall, the mentality, every day, hard work, focus on our task and in our improvements. Every day, our standards high in everything, and then playing matches, trying to have our high confidence there and get it. “So, the mentality is very important. Individually as well, try to feel themselves as comfortable and confident during their task and playing with the structure we have. “Sometimes, we need time to build it. We did it before as well, we were building it, and still building this year, because we are now more or less in a good position in the table, the last matches winning, but we have a lot of things to improve and we have a lot of things to try to work, to do better.” On Taylor Harwood-Bellis... “He’s giving us quality in our build-up, skills, care with the ball. With his experiences in Premier League, he’s feeling comfortable playing, facing different teams, and he has qualities as well, with everything we need. “In set-pieces, defensively and offensively, he’s strong heading. And I think his mentality is a very, very good mentality in the level we want. He’s a winner, he’s a competitive player. “He wants to learn every day. He’s understanding quick, tactically, everything we need. So, he is intelligent, and he has qualities, and he’s adapting quick. “So, it’s a very good example for other players we can have as well, waiting [for] their moment.” On Nicolas Jackson and Johan Manzambi... “Experiences, practice, those are giving them their improvements. “Then, of course, how we can set them in our structure doing their task, trying to understand other players as well, because they can understand together, and they can feel comfortable both playing more or less close, but they need always their team-mates. “So, we are in this process, and each match we are playing is something adding us experience, practice, to try to analyse, to show them. “I am happy with them, but I expect even more, because I think they can do more.” Watch Emery's full pre-match press conference now via VillaTV, by clicking below...",
-      "date": "2026-12-29T14:49:00Z",
-      "url": "https://avfc.co.uk/news/2026/december/29/prematch-emery-looks-ahead-to-liverpool/",
-      "matched_players": [
-        "alysson",
-        "manzambi",
-        "harwood-bellis",
-        "hall"
-      ]
-    },
-    {
-      "id": 4809576,
-      "title": "Team news for Liverpool encounter",
-      "summary": "Fixtures Aston Villa Vs. Liverpool - Wed, Dec 30 2026, 20:15 Unai Emery will check on the availability of Alysson and Victor Lindelöf ahead of Aston Villa’s clash against Liverpool. Brazilian winger Alysson missed our Boxing Day victory over Leeds United, while centre-back Lindelöf has been forced to sit out of the club’s last two matches due to injury. João Gomes serves the final game of his two-match suspension having been shown a red card against Chelsea at Stamford Bridge. Gomes completes his ban against the Reds at Villa Park on Wednesday (ko 8.15pm), as Unai Emery’s side look to extend our 13-match unbeaten record in the Premier League. Leon Goretzka remains sidelined with injury, while long-term absentee Amadou Onana continues to target a spring comeback. Asked about Alysson and Lindelöf at Tuesday afternoon’s pre-match media conference, Unai Emery said: “Not big news. “Tomorrow we’ll see because we need to wait for some issues.” Asked if it’s a maybe for both, Emery added: “Yes.”",
-      "date": "2026-12-29T14:10:00Z",
-      "url": "https://avfc.co.uk/news/2026/december/29/prematch-team-news-for-liverpool-encounter/",
-      "matched_players": [
-        "alysson"
-      ]
-    },
-    {
-      "id": 4809527,
-      "title": "Pochettino: Playing for United is a privilege",
-      "summary": "Ahead of Wednesday night's clash with Sunderland at Old Trafford, Mauricio Pochettino spoke to the media about the importance of what it means to represent United - on the pitch and in the dugout - but highlighted the responsibility that privilege comes with.",
-      "date": "2026-12-29T14:00:00Z",
-      "url": "https://www.manutd.com/en/news/pochettino-says-playing-for-united-is-a-privilege-dec-2026",
-      "matched_players": [
-        "trafford"
-      ]
-    },
-    {
-      "id": 4809526,
-      "title": "Team news for United v Sunderland",
-      "summary": "Manchester United head coach Mauricio Pochettino has provided an update on his squad, ahead of Wednesday’s Premier League match against Sunderland.",
-      "date": "2026-12-29T14:00:00Z",
-      "url": "https://www.manutd.com/en/news/team-news-for-united-v-sunderland-30-dec-2026",
-      "matched_players": []
-    },
-    {
-      "id": 4809259,
-      "title": "Alysson and Lindelof to be assessed ahead of Villa v Liverpool",
-      "summary": "",
-      "date": "2026-12-28T10:32:00Z",
-      "url": "https://www.avfc.co.uk/news/2026/december/29/prematch-team-news-for-liverpool-encounter/",
-      "matched_players": [
-        "alysson"
-      ]
-    }
-  ]
+  "press_wire": []
 }
