@@ -148,6 +148,10 @@ class FPLClient(IFPLGateway):
                 return True
 
         if self.email and self.password:
+            # Drop expired Bearer header so lineup/transfer calls fall through to Playwright
+            if self.bearer_token and self._is_token_expired(self.bearer_token):
+                self.session.headers.pop("x-api-authorization", None)
+                logger.warning("Cleared expired FPL Bearer token; falling back to Playwright credentials.")
             self.is_authenticated = True
             logger.info("Autonomous FPL Playwright credentials ready.")
             return True

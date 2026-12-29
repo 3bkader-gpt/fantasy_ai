@@ -1,4 +1,5 @@
 import logging
+import time
 from typing import List, Dict, Any, Optional
 import requests
 
@@ -16,9 +17,11 @@ logger = logging.getLogger("GeminiAdvisor")
 class GeminiAdvisor(IAIAdvisor):
     """Provides tactical reasoning and generates Arabic manager briefings using Google Gemini."""
 
+    TRANSIENT_STATUS_CODES = {429, 500, 502, 503, 504}
+
     def __init__(self, api_key: str = config.gemini_api_key, primary_model: str = config.gemini_model):
         self.api_key = api_key
-        # Order fallback models from newest to oldest
+        # Order fallback models from newest to most resilient lite fallbacks
         models = [
             primary_model,
             "gemini-3.8-flash",
@@ -26,7 +29,8 @@ class GeminiAdvisor(IAIAdvisor):
             "gemini-3.6-flash",
             "gemini-3.5-flash",
             "gemini-3.5-flash-lite",
-            "gemini-3.1-flash-lite"
+            "gemini-3.1-flash-lite",
+            "gemini-flash-lite-latest",
         ]
         self.models = [m for m in dict.fromkeys(models) if m]
         self.rate_limiter = GeminiRateLimiter()
@@ -42,30 +46,44 @@ class GeminiAdvisor(IAIAdvisor):
         if system_instruction:
             payload["systemInstruction"] = {"parts": [{"text": system_instruction}]}
 
-        last_error = ""
+        errors: List[str] = []
         for model in self.models:
             if not self.rate_limiter.can_call(model):
                 logger.info(f"Skipping model {model} due to rate limits quota.")
                 continue
 
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={self.api_key}"
-            try:
-                res = requests.post(url, json=payload, headers={"Content-Type": "application/json"}, timeout=25)
-                if res.status_code == 200:
-                    data = res.json()
-                    candidates = data.get("candidates", [])
-                    if candidates:
-                        usage = data.get("usageMetadata", {})
-                        tokens = usage.get("totalTokenCount", 0)
-                        self.rate_limiter.record_call(model, total_tokens=tokens)
-                        logger.info(f"Logged Gemini usage for {model}: {tokens} tokens. Quota updated.")
-                        return candidates[0]["content"]["parts"][0]["text"]
-                last_error = f"Model {model} returned {res.status_code}: {res.text[:120]}"
-            except Exception as e:
-                last_error = f"{model} error: {e}"
-                logger.warning(last_error)
+            for attempt in range(2):
+                try:
+                    res = requests.post(url, json=payload, headers={"Content-Type": "application/json"}, timeout=15)
+                    if res.status_code == 200:
+                        data = res.json()
+                        candidates = data.get("candidates", [])
+                        if candidates:
+                            usage = data.get("usageMetadata", {})
+                            tokens = usage.get("totalTokenCount", 0)
+                            self.rate_limiter.record_call(model, total_tokens=tokens)
+                            logger.info(f"Logged Gemini usage for {model}: {tokens} tokens. Quota updated.")
+                            return candidates[0]["content"]["parts"][0]["text"]
+                    if res.status_code in self.TRANSIENT_STATUS_CODES and attempt == 0:
+                        logger.warning(f"Gemini model {model} returned transient HTTP {res.status_code}. Retrying in 1.5s...")
+                        time.sleep(1.5)
+                        continue
+                    err = f"Model {model} returned {res.status_code}: {res.text[:120]}"
+                    errors.append(err)
+                    break
+                except Exception as e:
+                    if attempt == 0:
+                        logger.warning(f"Gemini model {model} transient error: {e}. Retrying in 1.5s...")
+                        time.sleep(1.5)
+                        continue
+                    err = f"{model} error: {e}"
+                    errors.append(err)
+                    logger.warning(err)
+                    break
 
-        return f"⚠️ تعذر الاتصال بـ Gemini API: {last_error}"
+        summary = " | ".join(errors[-3:]) if errors else "No eligible models available"
+        return f"⚠️ تعذر الاتصال بـ Gemini API: {summary}"
 
     def generate_briefing(
         self,
