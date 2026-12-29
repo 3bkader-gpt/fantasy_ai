@@ -1,0 +1,12 @@
+{
+  "gameweek": 17,
+  "sample_size_60m": 205,
+  "mae": 2.383,
+  "rmse": 3.026,
+  "spearman_rho": 0.0991,
+  "predicted_xi_xp": 64.4,
+  "actual_xi_with_cap": 63,
+  "captain_name": "B.Fernandes",
+  "captain_actual_pts": 6,
+  "gk_actual_pts": 4
+}
