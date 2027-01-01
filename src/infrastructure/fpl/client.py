@@ -64,7 +64,7 @@ class FPLClient(IFPLGateway):
             logger.debug(f"Could not parse token expiration: {e}")
         return False
 
-    def _persist_tokens(self, new_access_token: str, new_refresh_token: str):
+    def _persist_tokens(self, new_access_token: str, new_refresh_token: str) -> bool:
         """Persists newly rotated tokens to local .env and remote GitHub Secrets."""
         import subprocess
         # 1. Update local .env
@@ -88,14 +88,49 @@ class FPLClient(IFPLGateway):
             logger.debug(f"Could not update local .env with rotated tokens: {e}")
 
         # 2. Update GitHub Secrets via gh CLI (available in GitHub Actions & dev environment)
+        gh_ok = True
         try:
-            subprocess.run(["gh", "secret", "set", "FPL_BEARER_TOKEN", "--body", new_access_token],
-                           capture_output=True, timeout=10)
-            subprocess.run(["gh", "secret", "set", "FPL_REFRESH_TOKEN", "--body", new_refresh_token],
-                           capture_output=True, timeout=10)
-            logger.info("Persisted updated FPL tokens to GitHub Secrets.")
+            r1 = subprocess.run(["gh", "secret", "set", "FPL_BEARER_TOKEN", "--body", new_access_token],
+                                capture_output=True, text=True, timeout=15)
+            r2 = subprocess.run(["gh", "secret", "set", "FPL_REFRESH_TOKEN", "--body", new_refresh_token],
+                                capture_output=True, text=True, timeout=15)
+            if r1.returncode != 0 or r2.returncode != 0:
+                gh_ok = False
+                logger.error(
+                    f"Failed to persist tokens to GitHub Secrets "
+                    f"(bearer rc={r1.returncode}: {r1.stderr.strip()[:120]}, "
+                    f"refresh rc={r2.returncode}: {r2.stderr.strip()[:120]})"
+                )
+            else:
+                logger.info("Persisted updated FPL tokens to GitHub Secrets.")
         except Exception as e:
-            logger.debug(f"Could not update GitHub secrets: {e}")
+            gh_ok = False
+            logger.warning(f"Could not update GitHub secrets: {e}")
+        return gh_ok
+
+    def refresh_tokens_via_playwright(self) -> bool:
+        """Fallback: logs in via headless Chromium, extracts fresh OIDC tokens, and persists them."""
+        if not (self.email and self.password):
+            logger.warning("Playwright token renewal skipped: FPL_EMAIL/FPL_PASSWORD not configured.")
+            return False
+        try:
+            from .authenticator import PlaywrightFPLAuthenticator
+            tokens = PlaywrightFPLAuthenticator(self.email, self.password).extract_tokens_live()
+            new_token = (tokens.get("access_token") or "").strip()
+            new_refresh = (tokens.get("refresh_token") or "").strip()
+            if not new_token or not new_refresh:
+                logger.warning("Playwright login finished but OIDC tokens were missing from localStorage.")
+                return False
+            self.bearer_token = new_token
+            self.refresh_token = new_refresh
+            self.session.headers["x-api-authorization"] = f"Bearer {new_token}"
+            self.is_authenticated = True
+            persisted = self._persist_tokens(new_token, new_refresh)
+            logger.info("FPL tokens renewed via Playwright fallback.")
+            return persisted
+        except Exception as e:
+            logger.error(f"Playwright token renewal failed: {e}")
+            return False
 
     def refresh_access_token(self) -> bool:
         """Exchanges long-lived OAuth refresh token for a fresh short-lived access token,

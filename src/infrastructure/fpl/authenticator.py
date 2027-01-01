@@ -120,3 +120,27 @@ class PlaywrightFPLAuthenticator:
                 return {"status": "success" if res.get("status") in [200, 201] else "error", "code": res.get("status")}
             finally:
                 browser.close()
+
+    def extract_tokens_live(self) -> Dict[str, str]:
+        """Logs in via headless Chromium and reads OIDC access & refresh tokens from localStorage."""
+        with sync_playwright() as p:
+            browser, page = self._login_and_get_page(p)
+            try:
+                page.goto("https://fantasy.premierleague.com/en/my-team", wait_until="domcontentloaded", timeout=30000)
+                time.sleep(2)
+                tokens = page.evaluate("""() => {
+                    const key = Object.keys(localStorage).find(k => k.startsWith('oidc.user:https://account.premierleague.com'));
+                    if (!key) return { access_token: '', refresh_token: '' };
+                    try {
+                        const obj = JSON.parse(localStorage.getItem(key) || '{}');
+                        return {
+                            access_token: obj.access_token || '',
+                            refresh_token: obj.refresh_token || ''
+                        };
+                    } catch (e) {
+                        return { access_token: '', refresh_token: '' };
+                    }
+                }""")
+                return tokens or {"access_token": "", "refresh_token": ""}
+            finally:
+                browser.close()

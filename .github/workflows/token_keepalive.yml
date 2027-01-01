@@ -2,15 +2,15 @@ name: FPL OAuth Token Keep-Alive
 
 on:
   schedule:
-    # Refresh OAuth token every 4 days at 06:00 UTC to prevent expiration during international breaks
-    - cron: '0 6 */4 * *'
+    # Refresh OAuth token every 12 hours to prevent PingOne idle revocation
+    - cron: '0 */12 * * *'
   workflow_dispatch:
 
 jobs:
   refresh-fpl-token:
     name: Rotate & Persist FPL OAuth Token
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 10
 
     steps:
       - name: 📥 Checkout Repository
@@ -23,14 +23,40 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: ⚙️ Install Minimal Dependencies
+      - name: ⚙️ Install Dependencies
         # src.infrastructure.__init__ imports optimization (numpy/pulp/ortools) -> full requirements needed
         run: pip install -r requirements.txt
 
-      - name: 🔄 Refresh & Persist OAuth Tokens
+      - name: 🔄 Try Fast OAuth Token Refresh
+        id: oauth_refresh
         env:
           FPL_BEARER_TOKEN: ${{ secrets.FPL_BEARER_TOKEN }}
           FPL_REFRESH_TOKEN: ${{ secrets.FPL_REFRESH_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          python -c "
+          import os, sys
+          from src.infrastructure.fpl.client import FPLClient
+
+          client = FPLClient(dry_run=True)
+          ok = client.refresh_access_token()
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write(f'needs_playwright={\"false\" if ok else \"true\"}\n')
+          if ok:
+              print('✅ FPL OAuth token rotated and persisted to GitHub Secrets successfully.')
+          else:
+              print('⚠️ Fast OAuth refresh failed; will attempt Playwright fallback.')
+          "
+
+      - name: 🌐 Install Chromium for Playwright Fallback
+        if: steps.oauth_refresh.outputs.needs_playwright == 'true'
+        run: python -m playwright install --with-deps chromium
+
+      - name: 🔐 Renew Tokens via Playwright Fallback
+        if: steps.oauth_refresh.outputs.needs_playwright == 'true'
+        env:
+          FPL_EMAIL: ${{ secrets.FPL_EMAIL }}
+          FPL_PASSWORD: ${{ secrets.FPL_PASSWORD }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           GH_TOKEN: ${{ secrets.GH_PAT }}
@@ -41,13 +67,15 @@ jobs:
           from src.infrastructure.notifications.telegram import TelegramNotifier
 
           client = FPLClient(dry_run=True)
-          ok = client.refresh_access_token()
+          ok = client.refresh_tokens_via_playwright()
           if ok:
-              print('✅ FPL OAuth token rotated and persisted to GitHub Secrets successfully.')
+              msg = '✅ <b>Token Keep-Alive:</b> تم تجديد توكن FPL تلقائياً عبر Playwright Fallback وحفظه في GitHub Secrets.'
+              TelegramNotifier().send_message(msg)
+              print('✅ FPL tokens renewed via Playwright fallback and persisted.')
               sys.exit(0)
           else:
-              msg = '⚠️ <b>تنبيه Token Keep-Alive:</b> فشل تجديد توكن FPL التلقائي على السيرفر! يرجى تشغيل سكربت تجديد التوكن قبل الديدلاين القادم.'
+              msg = '⚠️ <b>تنبيه Token Keep-Alive:</b> فشل تجديد توكن FPL التلقائي (OAuth + Playwright) على السيرفر! يرجى تشغيل سكربت تجديد التوكن قبل الديدلاين القادم.'
               TelegramNotifier().send_message(msg)
-              print('❌ Failed to refresh FPL OAuth token.')
+              print('❌ Failed to renew FPL tokens via both OAuth and Playwright.')
               sys.exit(1)
           "
